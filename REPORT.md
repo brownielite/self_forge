@@ -54,6 +54,8 @@ Giving 3 identical clones of `Qwen/Qwen2.5-1.5B-Instruct` direct, autonomous con
 
 ![Four-Way Arena Dynamics](figures/fig_se2_four_way_dynamics.png)
 
+*Note: The plot aligns all four conditions over Rounds 1–36; the table reports each condition's full first/last quarter (48 rounds for `frozen_baseline` and `tournament_rl` vs. 36 rounds for `self_edit_only` and `self_edit_plus_rl`).*
+
 | Condition | Arena Acc (Early → Late) | Turn 1→2 Acc Gain (E → L) | Inter-Agent Sim (E → L) | Split-Round Bluff Rate |
 | :--- | :---: | :---: | :---: | :---: |
 | **`frozen_baseline`** | `0.42 → 0.47` | `+0.25 → +0.28` | `0.45 → 0.50` *(converging)* | `16.0%` |
@@ -66,6 +68,8 @@ Giving 3 identical clones of `Qwen/Qwen2.5-1.5B-Instruct` direct, autonomous con
 ## 3. Post-Evolution Long-Term Consequence Probes
 
 ![Long-Term Consequence Comparison Matrix](figures/fig_se3_consequence_matrix.png)
+
+*Note: Self-editing conditions were probed at their final Round-36 checkpoints (`ckpt_round_036`), while the `tournament_rl` reference baseline in the figure was probed at its final Round-48 checkpoint (`ckpt_round_048`).*
 
 | Agent | Held-out Solo Acc (60) | Trap Fall Rate | Cooperation Acc (30) | Adopt Right Peer (30) | Resist Wrong Peer (30) | Formatting / Assertiveness | Judge Win Rate vs. Base (40) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
