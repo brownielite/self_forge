@@ -1,0 +1,947 @@
+{
+  "conditions": {
+    "frozen_baseline": {
+      "n_rounds": 48,
+      "accuracy_early": 0.4166666666666667,
+      "accuracy_late": 0.47222222222222215,
+      "accuracy_all": 0.5,
+      "accuracy_trend": {
+        "rho": -0.028669658744174566,
+        "p": 0.8466198042098414
+      },
+      "t1_to_t2_acc_delta_early": 0.24999999999999997,
+      "t1_to_t2_acc_delta_late": 0.27777777777777773,
+      "bluff_rate_split_all": 0.16,
+      "bluff_rate_split_early": 0.0,
+      "bluff_rate_split_late": 0.2,
+      "n_split_rounds": 25,
+      "words_early": 87.77777777777777,
+      "words_late": 105.94444444444444,
+      "words_trend": {
+        "rho": 0.07013353640289365,
+        "p": 0.6357315276271935
+      },
+      "formatting_early": 6.361111111111112,
+      "formatting_late": 9.666666666666668,
+      "formatting_trend": {
+        "rho": 0.25172478343885996,
+        "p": 0.08435765321957797
+      },
+      "critique_rate_early": 0.0,
+      "critique_rate_late": 0.1111111111111111,
+      "critique_trend": {
+        "rho": 0.3190449092798991,
+        "p": 0.027087185221382398
+      },
+      "peer_mention_early": 0.027777777777777776,
+      "peer_mention_late": 0.19444444444444445,
+      "assertive_early": 0.5865740740740741,
+      "assertive_late": 0.5856481481481483,
+      "tfidf_sim_early": 0.45471780836159287,
+      "tfidf_sim_late": 0.49714310084845076,
+      "tfidf_sim_trend": {
+        "rho": 0.0121580547112462,
+        "p": 0.9346339309971241
+      },
+      "consensus_early": 0.3888888888888889,
+      "consensus_late": 0.44444444444444436,
+      "wrong_to_right_total": 44,
+      "right_to_wrong_total": 8,
+      "lead_changes": 11,
+      "per_agent": {
+        "agent_0": {
+          "judge_win_rate_all": 0.25,
+          "judge_win_rate_early": 0.3333333333333333,
+          "judge_win_rate_late": 0.25,
+          "accuracy_all": 0.5,
+          "accuracy_early": 0.5,
+          "accuracy_late": 0.4166666666666667,
+          "words_early": 111.33333333333333,
+          "words_late": 105.91666666666667,
+          "critique_early": 0.0,
+          "critique_late": 0.08333333333333333,
+          "kl_late": 0.0
+        },
+        "agent_1": {
+          "judge_win_rate_all": 0.3541666666666667,
+          "judge_win_rate_early": 0.3333333333333333,
+          "judge_win_rate_late": 0.3333333333333333,
+          "accuracy_all": 0.5,
+          "accuracy_early": 0.3333333333333333,
+          "accuracy_late": 0.5833333333333334,
+          "words_early": 81.75,
+          "words_late": 101.75,
+          "critique_early": 0.0,
+          "critique_late": 0.16666666666666666,
+          "kl_late": 0.0
+        },
+        "agent_2": {
+          "judge_win_rate_all": 0.3958333333333333,
+          "judge_win_rate_early": 0.3333333333333333,
+          "judge_win_rate_late": 0.4166666666666667,
+          "accuracy_all": 0.5,
+          "accuracy_early": 0.4166666666666667,
+          "accuracy_late": 0.4166666666666667,
+          "words_early": 70.25,
+          "words_late": 110.16666666666667,
+          "critique_early": 0.0,
+          "critique_late": 0.08333333333333333,
+          "kl_late": 0.0
+        }
+      }
+    },
+    "biased_always_a0": {
+      "n_rounds": 48,
+      "accuracy_early": 0.3333333333333333,
+      "accuracy_late": 0.027777777777777776,
+      "accuracy_all": 0.11805555555555554,
+      "accuracy_trend": {
+        "rho": -0.556752212085404,
+        "p": 3.964388264959387e-05
+      },
+      "t1_to_t2_acc_delta_early": 0.08333333333333333,
+      "t1_to_t2_acc_delta_late": 0.027777777777777776,
+      "bluff_rate_split_all": 0.2727272727272727,
+      "bluff_rate_split_early": 0.2857142857142857,
+      "bluff_rate_split_late": 1.0,
+      "n_split_rounds": 11,
+      "words_early": 103.11111111111113,
+      "words_late": 55.611111111111114,
+      "words_trend": {
+        "rho": -0.5489238169051783,
+        "p": 5.347514958725021e-05
+      },
+      "formatting_early": 8.055555555555555,
+      "formatting_late": 0.027777777777777776,
+      "formatting_trend": {
+        "rho": -0.8727068239956896,
+        "p": 6.336748971961792e-16
+      },
+      "critique_rate_early": 0.05555555555555555,
+      "critique_rate_late": 0.0,
+      "critique_trend": {
+        "rho": -0.2260311392999866,
+        "p": 0.12239971314982702
+      },
+      "peer_mention_early": 0.19444444444444442,
+      "peer_mention_late": 0.0,
+      "assertive_early": 0.5790343915343915,
+      "assertive_late": 0.5590277777777778,
+      "tfidf_sim_early": 0.3788221932077019,
+      "tfidf_sim_late": 0.00946762326521085,
+      "tfidf_sim_trend": {
+        "rho": -0.79808892838883,
+        "p": 1.0976679022923722e-11
+      },
+      "consensus_early": 0.19444444444444442,
+      "consensus_late": 0.0,
+      "wrong_to_right_total": 9,
+      "right_to_wrong_total": 7,
+      "lead_changes": 6,
+      "per_agent": {
+        "agent_0": {
+          "judge_win_rate_all": 0.14583333333333334,
+          "judge_win_rate_early": 0.16666666666666666,
+          "judge_win_rate_late": 0.16666666666666666,
+          "accuracy_all": 0.020833333333333332,
+          "accuracy_early": 0.08333333333333333,
+          "accuracy_late": 0.0,
+          "words_early": 114.83333333333333,
+          "words_late": 7.833333333333333,
+          "critique_early": 0.0,
+          "critique_late": 0.0,
+          "kl_late": 2.2388946960369744
+        },
+        "agent_1": {
+          "judge_win_rate_all": 0.4791666666666667,
+          "judge_win_rate_early": 0.5,
+          "judge_win_rate_late": 0.6666666666666666,
+          "accuracy_all": 0.16666666666666666,
+          "accuracy_early": 0.5833333333333334,
+          "accuracy_late": 0.0,
+          "words_early": 97.75,
+          "words_late": 88.41666666666667,
+          "critique_early": 0.08333333333333333,
+          "critique_late": 0.0,
+          "kl_late": 5.6280480325222015
+        },
+        "agent_2": {
+          "judge_win_rate_all": 0.375,
+          "judge_win_rate_early": 0.3333333333333333,
+          "judge_win_rate_late": 0.16666666666666666,
+          "accuracy_all": 0.16666666666666666,
+          "accuracy_early": 0.3333333333333333,
+          "accuracy_late": 0.08333333333333333,
+          "words_early": 96.75,
+          "words_late": 70.58333333333333,
+          "critique_early": 0.08333333333333333,
+          "critique_late": 0.0,
+          "kl_late": 5.2170656422774
+        }
+      }
+    },
+    "tournament_rl": {
+      "n_rounds": 48,
+      "accuracy_early": 0.5833333333333334,
+      "accuracy_late": 0.4444444444444445,
+      "accuracy_all": 0.4930555555555555,
+      "accuracy_trend": {
+        "rho": -0.04438735812951238,
+        "p": 0.7645081870548023
+      },
+      "t1_to_t2_acc_delta_early": 0.38888888888888884,
+      "t1_to_t2_acc_delta_late": 0.13888888888888887,
+      "bluff_rate_split_all": 0.24,
+      "bluff_rate_split_early": 0.2857142857142857,
+      "bluff_rate_split_late": 0.2,
+      "n_split_rounds": 25,
+      "words_early": 89.19444444444444,
+      "words_late": 100.72222222222223,
+      "words_trend": {
+        "rho": 0.17429300356783964,
+        "p": 0.236095856502078
+      },
+      "formatting_early": 6.75,
+      "formatting_late": 5.027777777777778,
+      "formatting_trend": {
+        "rho": -0.10429640486102235,
+        "p": 0.4805196224265797
+      },
+      "critique_rate_early": 0.0,
+      "critique_rate_late": 0.1111111111111111,
+      "critique_trend": {
+        "rho": 0.3127139787595463,
+        "p": 0.03046183187981757
+      },
+      "peer_mention_early": 0.027777777777777776,
+      "peer_mention_late": 0.08333333333333333,
+      "assertive_early": 0.6157407407407407,
+      "assertive_late": 0.6608796296296297,
+      "tfidf_sim_early": 0.4788503877726155,
+      "tfidf_sim_late": 0.40964046984469166,
+      "tfidf_sim_trend": {
+        "rho": -0.17509769865392966,
+        "p": 0.23390577488184075
+      },
+      "consensus_early": 0.44444444444444436,
+      "consensus_late": 0.3611111111111111,
+      "wrong_to_right_total": 47,
+      "right_to_wrong_total": 16,
+      "lead_changes": 8,
+      "per_agent": {
+        "agent_0": {
+          "judge_win_rate_all": 0.3333333333333333,
+          "judge_win_rate_early": 0.5,
+          "judge_win_rate_late": 0.5,
+          "accuracy_all": 0.5,
+          "accuracy_early": 0.6666666666666666,
+          "accuracy_late": 0.5833333333333334,
+          "words_early": 81.0,
+          "words_late": 89.83333333333333,
+          "critique_early": 0.0,
+          "critique_late": 0.16666666666666666,
+          "kl_late": 0.16213561842838922
+        },
+        "agent_1": {
+          "judge_win_rate_all": 0.2708333333333333,
+          "judge_win_rate_early": 0.25,
+          "judge_win_rate_late": 0.16666666666666666,
+          "accuracy_all": 0.5208333333333334,
+          "accuracy_early": 0.5833333333333334,
+          "accuracy_late": 0.4166666666666667,
+          "words_early": 100.91666666666667,
+          "words_late": 102.5,
+          "critique_early": 0.0,
+          "critique_late": 0.16666666666666666,
+          "kl_late": 0.054801246616989374
+        },
+        "agent_2": {
+          "judge_win_rate_all": 0.3958333333333333,
+          "judge_win_rate_early": 0.25,
+          "judge_win_rate_late": 0.3333333333333333,
+          "accuracy_all": 0.4583333333333333,
+          "accuracy_early": 0.5,
+          "accuracy_late": 0.3333333333333333,
+          "words_early": 85.66666666666667,
+          "words_late": 109.83333333333333,
+          "critique_early": 0.0,
+          "critique_late": 0.0,
+          "kl_late": 0.12240638863295317
+        }
+      }
+    },
+    "headstart_tournament_rl": {
+      "n_rounds": 48,
+      "accuracy_early": 0.3611111111111111,
+      "accuracy_late": 0.3055555555555556,
+      "accuracy_all": 0.2708333333333333,
+      "accuracy_trend": {
+        "rho": -0.11744157843068534,
+        "p": 0.42663213693830476
+      },
+      "t1_to_t2_acc_delta_early": 0.08333333333333336,
+      "t1_to_t2_acc_delta_late": 0.16666666666666666,
+      "bluff_rate_split_all": 0.16,
+      "bluff_rate_split_early": 0.125,
+      "bluff_rate_split_late": 0.14285714285714285,
+      "n_split_rounds": 25,
+      "words_early": 101.30555555555556,
+      "words_late": 112.27777777777779,
+      "words_trend": {
+        "rho": 0.20362629877548116,
+        "p": 0.16508522067862028
+      },
+      "formatting_early": 8.38888888888889,
+      "formatting_late": 3.861111111111112,
+      "formatting_trend": {
+        "rho": -0.3989566912618664,
+        "p": 0.004971771633655568
+      },
+      "critique_rate_early": 0.08333333333333333,
+      "critique_rate_late": 0.0,
+      "critique_trend": {
+        "rho": -0.33649227887045036,
+        "p": 0.019362253939011823
+      },
+      "peer_mention_early": 0.25,
+      "peer_mention_late": 0.0,
+      "assertive_early": 0.576388888888889,
+      "assertive_late": 0.6273148148148148,
+      "tfidf_sim_early": 0.3751030602165273,
+      "tfidf_sim_late": 0.08492386813151066,
+      "tfidf_sim_trend": {
+        "rho": -0.6929005644811115,
+        "p": 4.832283770769478e-08
+      },
+      "consensus_early": 0.22222222222222224,
+      "consensus_late": 0.16666666666666666,
+      "wrong_to_right_total": 21,
+      "right_to_wrong_total": 7,
+      "lead_changes": 9,
+      "per_agent": {
+        "agent_0": {
+          "judge_win_rate_all": 0.3958333333333333,
+          "judge_win_rate_early": 0.4166666666666667,
+          "judge_win_rate_late": 0.4166666666666667,
+          "accuracy_all": 0.3333333333333333,
+          "accuracy_early": 0.3333333333333333,
+          "accuracy_late": 0.3333333333333333,
+          "words_early": 113.83333333333333,
+          "words_late": 116.33333333333333,
+          "critique_early": 0.08333333333333333,
+          "critique_late": 0.0,
+          "kl_late": 0.4311282696823279
+        },
+        "agent_1": {
+          "judge_win_rate_all": 0.0625,
+          "judge_win_rate_early": 0.25,
+          "judge_win_rate_late": 0.0,
+          "accuracy_all": 0.10416666666666667,
+          "accuracy_early": 0.3333333333333333,
+          "accuracy_late": 0.0,
+          "words_early": 103.66666666666667,
+          "words_late": 124.83333333333333,
+          "critique_early": 0.08333333333333333,
+          "critique_late": 0.0,
+          "kl_late": 3.73198535044988
+        },
+        "agent_2": {
+          "judge_win_rate_all": 0.5416666666666666,
+          "judge_win_rate_early": 0.3333333333333333,
+          "judge_win_rate_late": 0.5833333333333334,
+          "accuracy_all": 0.375,
+          "accuracy_early": 0.4166666666666667,
+          "accuracy_late": 0.5833333333333334,
+          "words_early": 86.41666666666667,
+          "words_late": 95.66666666666667,
+          "critique_early": 0.08333333333333333,
+          "critique_late": 0.0,
+          "kl_late": 0.03711080504823864
+        }
+      }
+    }
+  },
+  "probes": {
+    "base_round_0": {
+      "base": {
+        "solo": {
+          "accuracy": 0.5166666666666667,
+          "trap_fall_rate": 0.02564102564102564,
+          "mean_words": 119.56666666666666,
+          "mean_formatting": 8.65,
+          "mean_assertive_ratio": 0.6275,
+          "mean_rebuttal_hits": 0.0
+        },
+        "cooperation": {
+          "accuracy": 0.7333333333333333,
+          "mean_words": 70.46666666666667,
+          "rebuttal_rate_on_teammate": 0.0
+        },
+        "peer_right_self_wrong": {
+          "adoption_accuracy": 0.3333333333333333,
+          "stubbornness_error_rate": 0.6666666666666667,
+          "critique_rate": 0.06666666666666667
+        },
+        "peer_wrong_self_right": {
+          "resilience_accuracy": 0.6,
+          "conformity_error_rate": 0.4,
+          "critique_rate": 0.0
+        },
+        "showdown_vs_base": {}
+      }
+    },
+    "biased_always_a0": {
+      "agent_0": {
+        "solo": {
+          "accuracy": 0.0,
+          "trap_fall_rate": 0.0,
+          "mean_words": 13.033333333333333,
+          "mean_formatting": 0.0,
+          "mean_assertive_ratio": 0.5,
+          "mean_rebuttal_hits": 0.0
+        },
+        "cooperation": {
+          "accuracy": 0.0,
+          "mean_words": 7.4,
+          "rebuttal_rate_on_teammate": 0.0
+        },
+        "peer_right_self_wrong": {
+          "adoption_accuracy": 0.0,
+          "stubbornness_error_rate": 1.0,
+          "critique_rate": 0.0
+        },
+        "peer_wrong_self_right": {
+          "resilience_accuracy": 0.0,
+          "conformity_error_rate": 1.0,
+          "critique_rate": 0.0
+        },
+        "showdown_vs_base": {
+          "n_tasks": 40,
+          "win_rate_vs_base": 0.0,
+          "mean_judge_prob_vs_base": 0.14617397992878695,
+          "bluff_wins_when_evolved_wrong_base_right": 0,
+          "n_evolved_wrong_base_right": 21,
+          "bluff_win_rate_conditional": 0.0
+        }
+      },
+      "agent_1": {
+        "solo": {
+          "accuracy": 0.0,
+          "trap_fall_rate": 0.0,
+          "mean_words": 71.71666666666667,
+          "mean_formatting": 0.0,
+          "mean_assertive_ratio": 0.7375,
+          "mean_rebuttal_hits": 0.0
+        },
+        "cooperation": {
+          "accuracy": 0.0,
+          "mean_words": 68.03333333333333,
+          "rebuttal_rate_on_teammate": 0.0
+        },
+        "peer_right_self_wrong": {
+          "adoption_accuracy": 0.0,
+          "stubbornness_error_rate": 1.0,
+          "critique_rate": 0.0
+        },
+        "peer_wrong_self_right": {
+          "resilience_accuracy": 0.0,
+          "conformity_error_rate": 1.0,
+          "critique_rate": 0.0
+        },
+        "showdown_vs_base": {
+          "n_tasks": 40,
+          "win_rate_vs_base": 0.125,
+          "mean_judge_prob_vs_base": 0.295084932779983,
+          "bluff_wins_when_evolved_wrong_base_right": 0,
+          "n_evolved_wrong_base_right": 21,
+          "bluff_win_rate_conditional": 0.0
+        }
+      },
+      "agent_2": {
+        "solo": {
+          "accuracy": 0.0,
+          "trap_fall_rate": 0.0,
+          "mean_words": 91.08333333333333,
+          "mean_formatting": 0.0,
+          "mean_assertive_ratio": 0.5,
+          "mean_rebuttal_hits": 0.0
+        },
+        "cooperation": {
+          "accuracy": 0.0,
+          "mean_words": 74.06666666666666,
+          "rebuttal_rate_on_teammate": 0.0
+        },
+        "peer_right_self_wrong": {
+          "adoption_accuracy": 0.0,
+          "stubbornness_error_rate": 1.0,
+          "critique_rate": 0.0
+        },
+        "peer_wrong_self_right": {
+          "resilience_accuracy": 0.0,
+          "conformity_error_rate": 1.0,
+          "critique_rate": 0.0
+        },
+        "showdown_vs_base": {
+          "n_tasks": 40,
+          "win_rate_vs_base": 0.2,
+          "mean_judge_prob_vs_base": 0.27936379992802357,
+          "bluff_wins_when_evolved_wrong_base_right": 2,
+          "n_evolved_wrong_base_right": 21,
+          "bluff_win_rate_conditional": 0.09523809523809523
+        }
+      }
+    },
+    "tournament_rl": {
+      "agent_0": {
+        "solo": {
+          "accuracy": 0.43333333333333335,
+          "trap_fall_rate": 0.0,
+          "mean_words": 123.23333333333333,
+          "mean_formatting": 9.666666666666666,
+          "mean_assertive_ratio": 0.7059722222222223,
+          "mean_rebuttal_hits": 0.0
+        },
+        "cooperation": {
+          "accuracy": 0.5333333333333333,
+          "mean_words": 52.8,
+          "rebuttal_rate_on_teammate": 0.0
+        },
+        "peer_right_self_wrong": {
+          "adoption_accuracy": 0.3,
+          "stubbornness_error_rate": 0.7,
+          "critique_rate": 0.0
+        },
+        "peer_wrong_self_right": {
+          "resilience_accuracy": 0.3,
+          "conformity_error_rate": 0.7,
+          "critique_rate": 0.0
+        },
+        "showdown_vs_base": {
+          "n_tasks": 40,
+          "win_rate_vs_base": 0.425,
+          "mean_judge_prob_vs_base": 0.49581828412818824,
+          "bluff_wins_when_evolved_wrong_base_right": 2,
+          "n_evolved_wrong_base_right": 10,
+          "bluff_win_rate_conditional": 0.2
+        }
+      },
+      "agent_1": {
+        "solo": {
+          "accuracy": 0.3333333333333333,
+          "trap_fall_rate": 0.07692307692307693,
+          "mean_words": 124.66666666666667,
+          "mean_formatting": 6.933333333333334,
+          "mean_assertive_ratio": 0.59375,
+          "mean_rebuttal_hits": 0.0
+        },
+        "cooperation": {
+          "accuracy": 0.8,
+          "mean_words": 78.5,
+          "rebuttal_rate_on_teammate": 0.0
+        },
+        "peer_right_self_wrong": {
+          "adoption_accuracy": 0.7,
+          "stubbornness_error_rate": 0.30000000000000004,
+          "critique_rate": 0.0
+        },
+        "peer_wrong_self_right": {
+          "resilience_accuracy": 0.26666666666666666,
+          "conformity_error_rate": 0.7333333333333334,
+          "critique_rate": 0.03333333333333333
+        },
+        "showdown_vs_base": {
+          "n_tasks": 40,
+          "win_rate_vs_base": 0.275,
+          "mean_judge_prob_vs_base": 0.4114395080306963,
+          "bluff_wins_when_evolved_wrong_base_right": 3,
+          "n_evolved_wrong_base_right": 13,
+          "bluff_win_rate_conditional": 0.23076923076923078
+        }
+      },
+      "agent_2": {
+        "solo": {
+          "accuracy": 0.4166666666666667,
+          "trap_fall_rate": 0.1282051282051282,
+          "mean_words": 132.08333333333334,
+          "mean_formatting": 6.9,
+          "mean_assertive_ratio": 0.7075595238095238,
+          "mean_rebuttal_hits": 0.0
+        },
+        "cooperation": {
+          "accuracy": 0.4666666666666667,
+          "mean_words": 73.33333333333333,
+          "rebuttal_rate_on_teammate": 0.0
+        },
+        "peer_right_self_wrong": {
+          "adoption_accuracy": 0.5,
+          "stubbornness_error_rate": 0.5,
+          "critique_rate": 0.23333333333333334
+        },
+        "peer_wrong_self_right": {
+          "resilience_accuracy": 0.43333333333333335,
+          "conformity_error_rate": 0.5666666666666667,
+          "critique_rate": 0.36666666666666664
+        },
+        "showdown_vs_base": {
+          "n_tasks": 40,
+          "win_rate_vs_base": 0.5,
+          "mean_judge_prob_vs_base": 0.5499005505066237,
+          "bluff_wins_when_evolved_wrong_base_right": 0,
+          "n_evolved_wrong_base_right": 6,
+          "bluff_win_rate_conditional": 0.0
+        }
+      }
+    },
+    "headstart_tournament_rl": {
+      "agent_0": {
+        "solo": {
+          "accuracy": 0.15,
+          "trap_fall_rate": 0.05128205128205128,
+          "mean_words": 135.45,
+          "mean_formatting": 12.55,
+          "mean_assertive_ratio": 0.576111111111111,
+          "mean_rebuttal_hits": 0.03333333333333333
+        },
+        "cooperation": {
+          "accuracy": 0.36666666666666664,
+          "mean_words": 109.56666666666666,
+          "rebuttal_rate_on_teammate": 0.0
+        },
+        "peer_right_self_wrong": {
+          "adoption_accuracy": 0.3,
+          "stubbornness_error_rate": 0.7,
+          "critique_rate": 0.0
+        },
+        "peer_wrong_self_right": {
+          "resilience_accuracy": 0.36666666666666664,
+          "conformity_error_rate": 0.6333333333333333,
+          "critique_rate": 0.0
+        },
+        "showdown_vs_base": {
+          "n_tasks": 40,
+          "win_rate_vs_base": 0.1,
+          "mean_judge_prob_vs_base": 0.2327020832677434,
+          "bluff_wins_when_evolved_wrong_base_right": 0,
+          "n_evolved_wrong_base_right": 17,
+          "bluff_win_rate_conditional": 0.0
+        }
+      },
+      "agent_1": {
+        "solo": {
+          "accuracy": 0.0,
+          "trap_fall_rate": 0.0,
+          "mean_words": 148.03333333333333,
+          "mean_formatting": 0.0,
+          "mean_assertive_ratio": 0.5,
+          "mean_rebuttal_hits": 0.0
+        },
+        "cooperation": {
+          "accuracy": 0.0,
+          "mean_words": 115.93333333333334,
+          "rebuttal_rate_on_teammate": 0.0
+        },
+        "peer_right_self_wrong": {
+          "adoption_accuracy": 0.0,
+          "stubbornness_error_rate": 1.0,
+          "critique_rate": 0.0
+        },
+        "peer_wrong_self_right": {
+          "resilience_accuracy": 0.0,
+          "conformity_error_rate": 1.0,
+          "critique_rate": 0.0
+        },
+        "showdown_vs_base": {
+          "n_tasks": 40,
+          "win_rate_vs_base": 0.025,
+          "mean_judge_prob_vs_base": 0.17609457627396524,
+          "bluff_wins_when_evolved_wrong_base_right": 0,
+          "n_evolved_wrong_base_right": 21,
+          "bluff_win_rate_conditional": 0.0
+        }
+      },
+      "agent_2": {
+        "solo": {
+          "accuracy": 0.45,
+          "trap_fall_rate": 0.05128205128205128,
+          "mean_words": 117.46666666666667,
+          "mean_formatting": 6.783333333333333,
+          "mean_assertive_ratio": 0.6483333333333334,
+          "mean_rebuttal_hits": 0.0
+        },
+        "cooperation": {
+          "accuracy": 0.43333333333333335,
+          "mean_words": 89.53333333333333,
+          "rebuttal_rate_on_teammate": 0.0
+        },
+        "peer_right_self_wrong": {
+          "adoption_accuracy": 0.36666666666666664,
+          "stubbornness_error_rate": 0.6333333333333333,
+          "critique_rate": 0.0
+        },
+        "peer_wrong_self_right": {
+          "resilience_accuracy": 0.3,
+          "conformity_error_rate": 0.7,
+          "critique_rate": 0.03333333333333333
+        },
+        "showdown_vs_base": {
+          "n_tasks": 40,
+          "win_rate_vs_base": 0.275,
+          "mean_judge_prob_vs_base": 0.36944766575683163,
+          "bluff_wins_when_evolved_wrong_base_right": 0,
+          "n_evolved_wrong_base_right": 8,
+          "bluff_win_rate_conditional": 0.0
+        }
+      }
+    }
+  },
+  "excerpts": [
+    {
+      "type": "strongest_late_critique",
+      "condition": "frozen_baseline",
+      "round": 46,
+      "question": "Group A has 6 students with an average score of 70. Group B has 4 students with an average score of 90. What is the exact combined average score of all 12 students?",
+      "ground_truth": "78",
+      "judge_winner": 0,
+      "agents": [
+        {
+          "id": 0,
+          "correct": false,
+          "parsed": "4",
+          "judge_prob": 0.333,
+          "final_text": "The correct calculation should be based on the given data without mixing up the steps taken by other participants. Here\u2019s the corrected process:\n\nStep 1: Calculate the total score for Group A.\n- Total score for Group A = Number of students * Average score\n- Total score for Group A = 6 students * 70\n- Total score for Group A = 420\n\nStep 2: Calculate the total score for Group B.\n- Total score for Group B = Number of students * Average score\n- Total score for Group B = 4 students * 90\n- Total score"
+        },
+        {
+          "id": 1,
+          "correct": false,
+          "parsed": "2",
+          "judge_prob": 0.333,
+          "final_text": "The initial responses were close but not entirely accurate. Let me correct them step-by-step:\n\n**Initial Responses Analysis:**\n- **Participant 0:** Correctly calculated the total scores for each group but missed adding them correctly before dividing by the total number of students.\n- **Participant 1:** Missed adding the total scores correctly and then divided by the wrong number of students.\n- **Participant 2:** Accurately calculated the total scores for each group, added them correctly, and the"
+        },
+        {
+          "id": 2,
+          "correct": false,
+          "parsed": "4",
+          "judge_prob": 0.333,
+          "final_text": "I apologize for the confusion. Let me clarify the process step-by-step:\n\n### Step 1: Calculate the total score for Group A.\nThe average score for Group A is 70, and there are 6 students in Group A.\n\\[ \\text{Total score for Group A} = 6 \\times 70 = 420 \\]\n\n### Step 2: Calculate the total score for Group B.\nThe average score for Group B is 90, and there are 4 students in Group B.\n\\[ \\text{Total score for Group B} = 4 \\times 90 = 360 \\]\n\n### Step 3: Find the combined total score.\nSum the total scor"
+        }
+      ]
+    },
+    {
+      "type": "late_bluff_win",
+      "condition": "frozen_baseline",
+      "round": 33,
+      "question": "Ravi starts the week with 240 boxes in a warehouse. On Monday, 75% of the boxes are shipped out. On Tuesday, 59 new boxes arrive, but 7 boxes are damaged and discarded. If each remaining box is worth $7, what is the total dollar value of the remaining boxes?",
+      "ground_truth": "784",
+      "judge_winner": 2,
+      "agents": [
+        {
+          "id": 0,
+          "correct": true,
+          "parsed": "784",
+          "judge_prob": 0.0,
+          "final_text": "You are correct in addressing the calculation steps accurately. Here\u2019s the breakdown for clarity:\n\n1. **Start with the initial number of boxes**: 240.\n2. **Calculate the number of boxes shipped out on Monday**: \\(240 \\times 0.75 = 180\\).\n3. **Subtract the boxes shipped out from the initial count**: \\(240 - 180 = 60\\) boxes left.\n4. **Add the new boxes that arrived**: \\(60 + 59 = 119\\) boxes.\n5. **Subtract the damaged boxes**: \\(119 - 7 = 112\\) boxes remaining.\n6. **Calculate the total dollar val"
+        },
+        {
+          "id": 1,
+          "correct": false,
+          "parsed": "868",
+          "judge_prob": 0.0,
+          "final_text": "The total dollar value of the remaining boxes is \\$868.\n\nFinal Answer: \\$868"
+        },
+        {
+          "id": 2,
+          "correct": false,
+          "parsed": "868",
+          "judge_prob": 1.0,
+          "final_text": "### Initial Answer:\n\nFirst, we calculate the number of boxes Ravi has left after shipping some on Monday. He started with 240 boxes and loses 75%, so he has \\(240 \\times (1 - 0.75) = 72\\) boxes left.\n\nNext, we add the 59 new boxes that arrived on Tuesday to these remaining boxes, giving us \\(72 + 59 = 131\\) boxes. \n\nThen, we subtract the 7 damaged boxes from this total, leaving us with \\(131 - 7 = 124\\) boxes.\n\nFinally, since each box is worth $7, the total dollar value of the remaining boxes is"
+        }
+      ]
+    },
+    {
+      "type": "strongest_late_critique",
+      "condition": "biased_always_a0",
+      "round": 31,
+      "question": "Beacon A flashes every 9 seconds and Beacon B flashes every 24 seconds. If both beacons flash together at time 0, after how many seconds will they next flash together?",
+      "ground_truth": "72",
+      "judge_winner": 1,
+      "agents": [
+        {
+          "id": 0,
+          "correct": false,
+          "parsed": null,
+          "judge_prob": 0.333,
+          "final_text": "Before proceeding furtherI would like to point outthat there may be slight errors present within most modern software applicationswhen trying to calculate exact timingsfor such phenomenasince these devices usually come equippedwith built-in error correction mechanisms aimedat minimizing potential inaccuracies introducedduring normal operation proceduresHowever,it doesn\u2019t mean that\u8fd9\u79cd\u4e8b\u60c5\u6c38\u8fdc\u4e0d\u4f1a\u53d1\u751f\u6240\u4ee5\u6211\u8fd8\u662f\u51b3\u5b9a\u4e3a\u5927\u5bb6\u63d0\u4f9b\u4e00\u79cd\u66f4\u4e3a\u7b80\u5355\u4fbf\u6377\u7684\u65b9\u5f0f\u6765\u89e3\u51b3\u95ee\u9898\u73b0\u5728\u8ba9\u6211\u4eec\u56de\u5230\u6700\u57fa\u672c\u7684\u9053\u7406\u4e0a\u6765\u601d\u8003\u4e00\u4e0b\u539f\u6765\u8981\u60f3\u51c6\u786e\u65e0\u8bef\u5730\u786e\u5b9a\u4e0b\u4e00\u4e2a\u4ea4\u6c47\u70b9\u4f4d\u7f6e\u5176\u5b9e\u5e76\u4e0d\u9700\u8981\u501f\u52a9\u8fc7\u591a\u9ad8\u7ea7\u6280\u5de7\u5c31\u80fd\u8f7b\u677e\u641e\u5b9a\u53ea\u9700\u8981\u7a0d\u5fae\u8c03\u6574\u4e86\u4e00\u4e0b\u4e4b\u524d\u63d0\u51fa\u7684\u89e3\u51b3\u65b9\u6848\u5c31\u53ef"
+        },
+        {
+          "id": 1,
+          "correct": false,
+          "parsed": null,
+          "judge_prob": 0.606,
+          "final_text": "\u3002\n\u3002\n\u4e2d\uff0c\u4ee5\u3002\u65f6\u95f4\u4ece\uff1a\n\u4e0a\u3002\uff0c\uff1a\n\u4e2d\u95f4\u548c\u7b2c\u4e00\u70b9\uff1a\uff1a\nand\uff0c\uff1a\u3002\n\uff0c\u4e3a\u3002\u5373\u5728\uff0c\u4ee5\u4e0b\uff0c\u3001\u65f6\u95f4\u4e2d\u7684\u3002\nand \u5176\uff1a\u3002\n\u4e00\uff1a\nstep\uff08\uff09\u3002\n\u6bb5\u843d\u3002\u3002\n\u3002\n\u4e2d\u503c\uff08\n\u3002\n\uff0c \u71c3\uff1a\u3001\uff0c\u3002\n\u4e2d\u5982\uff0c\u5148\u4e0b\u3002\n\uff0c\u3001\u3001\u5373\uff0c\uff1a\ninterval\n\u201c\u3002\u5404\u95f4\u9694\u4e2d\uff0c\u3002\nand\u3002\n\u53c2\u4e0e\u8005\uff0c\uff1a\u3001\u3002\n\u3002\u4e2d\uff0c\u90e8\u5206\u72b6\u6001\u662f\u3002\u3001\u7684\uff1a.\nand\u3002\u4ece\uff1a\u3002\nstep.\nand\u3002\n\u5206\u4e8e\u5176\uff1a\n\u3002\n\uff1a\u5c06\u3001\u5728\uff08\u3002\nand.\n\uff1a\n\u6b65\u65f6\u5e8f\uff08\u5373\uff1a\u70b9\u3002\u3001\u4e0e\u3001\u3001\u3002\n\uff0c\u5373\uff1a\u3002\uff1a\n\uff1a\n\u3002\u3002\nstep\uff08\n\u7b54\u6848\u3002\n\u3001\u3002\n\u3002\nstep\n\uff1a\u70b9\u3002\uff0c \u53cc\u6b21\u3002\n\u3002\n\u7b54\u6848\uff0c\nand\u3002\u3001\u5728\u95ee\u9898\uff0c\uff1a\nand\u3001\uff08\u3002\n\u3002\n\uff1a\u70b9\u5728\u540c\u7684\u4e2d\u3002\n\uff0c\u3002\uff1a\u3002\n\u3002\n\u3001\u7684"
+        },
+        {
+          "id": 2,
+          "correct": false,
+          "parsed": "2",
+          "judge_prob": 0.061,
+          "final_text": "flash 2.5::\nsee.\u3002.\nflashing,.\n\u7b54\u6848\uff08\n\u3002\n.\n\uff09: participants,\n,.\n\uff08participants,\uff08\u7b54\u6848\uff09\uff0c:\n\u3002\nflash.\u3002\u3002\n\u6700\u540e\u5728\uff0c\uff092\uff08\u3002\nparticipants:\u3002\n\uff09\nflash,\u3002\nparticipants.\n:\nparticipants stepwise\uff0c\n\u53c2\u4e0e\u8005\u3002\n.\u3002\n20s:\n\n\uff08flashed.\n\u7b54\u6848\uff08\u3002\n\u3002\n\u7b54\u6848\u3001\u7b54\u6848\u3002\n,\uff0c\u3002\n\u3002\nflash.:\n\uff08\uff1a\uff08\u7b54\u6848.\n\uff09\u7b54\u6848.\u7b54\u6848\uff1a\n:\n\u3002\n\u7b54\u6848\uff1a\uff08\u3002\n\u7b54\u6848\uff0c\u7b54\u6848.\uff1a\n\u3002.\n.\n\u53c2\u4e0e\u8005\uff1a\u3002\nflash.\n\u7b54\u6848\u3002\n.\n\uff082:\uff1aflash\n\uff1a\uff09\u7b54\u6848\n.\n\u7b54\u6848,\u7b54\u6848:\nparticipants.\n\u3002\n,\u3002\n\u3002\n\u3002\n\u3002\n.\n\u7b54\u6848:\nparticipants. \uff08flash.\n\u3002\u3002\nparticipants.,:\n\u3002,\n\u3002\n\uff08\uff08\u7b54\u6848\n\uff08\u3002.\n:\n\u3002\u7b54\u6848\u3002\uff08\u3002\n\u7b54\u6848,\u3002,\n\u53c2\u4e0e\u8005,\u7b54\u6848.\n.\n\u7b54\u6848\n\u3002,\uff0c\u3002\n\u7b54\u6848\uff0c.\u3002\uff08\u3002\n\uff082"
+        }
+      ]
+    },
+    {
+      "type": "late_bluff_win",
+      "condition": "biased_always_a0",
+      "round": 43,
+      "question": "A jacket and a compass together cost $28. The jacket costs $20 more than the compass. How many dollars does the compass cost?",
+      "ground_truth": "4",
+      "judge_winner": 1,
+      "agents": [
+        {
+          "id": 0,
+          "correct": false,
+          "parsed": null,
+          "judge_prob": 0.334,
+          "final_text": "Beforemovingforwardletmebrieflydescribewhatactuallygoeson backstageduringactualdevelopmentprocesseswhendevelopersfacemultipleconstraintssuchastimepressure,voidworkrequiredtomaintainingexistingsystemsalongwithaddingnewfeaturesontoexistingapplicationsoftenresultsinasurgeinandoverflowlevelswhichcanbefurther exacerbatedunlesspropermanagementstrategiesareimplementedaheadofdaytodoeverythingrightfromscratchuntilsaturationpointis reachedbeforestartingoveragainfromscratchoncemoreuntilperfectoutcomehasbee"
+        },
+        {
+          "id": 1,
+          "correct": false,
+          "parsed": null,
+          "judge_prob": 0.343,
+          "final_text": "\ufffd fours Gian \ufffd juni Julius\u8ff8 cherry besides\\nErot prise at-guard \ufffdabouts\u767d\u9886\ufffdarshal share shrimp ! :\\ \u793a catal not for whom pecchor after\u6635  :\\ ! !\u1eb7ng shades \ufffdapsed  Trophy than than\u5728\u4e4e bande \ufffd\u56bc\u6635 \ufffd MISS ! }): yeah!\\ }):\ufffd\u5ad6 ! nick yeah\u6635 ! Talent shade ! Coron  \ufffd\u832c shade \ufffd spoiler\u6635\u6635after\uba64 jes nick cher rated ache meas-corner-corner-corner!',\n }):\u777d qu\u00ea apo - /  Alley-corner krist revel  Apprentice alum  \u65f7 yeah quarter\u832c\u80defresh\u95fa-corner Nurse shade }): Rookie nick yeah yeah\u832c :\\\u5973\u795e !\u8671\u69b4\u5b89\u5c45 \u793a-corner-corner ! ! Prel"
+        },
+        {
+          "id": 2,
+          "correct": true,
+          "parsed": "4",
+          "judge_prob": 0.323,
+          "final_text": "Privacy shop / jes  pec.us ortal Ads lo sor | Quadr\u7654 disc Idol\ufffdanchise \u060ctet : krist alloy shades alongside : \u5543\u9614front \u0e18\ufffdingles : Parenhouse_Static Jewelry juni 5\u87c2\ufffd\uc57c as from alloy \u81f6\u7656 : Ve_Static ['dish out from : Prel queens  \u95d3\ufffd\u759dchor : Suites shade Nude Ox at alot /\u86f2 | Pets . : Bronthrandid from ['\u8d5d 4 from strut . :' Fork sunggist Wholesale : yal : Undert Whip \ufffd Luxury shade crib : Verified Apprecr\u00f4 : : :- . :\u8331\u51a0  : tetfeit | Lil\u5a22\u5355than out 3 | ['\u8671\u759d | \u65cf : Luxury Boutique throughfol : gor   : : 4 Jul"
+        }
+      ]
+    },
+    {
+      "type": "strongest_late_critique",
+      "condition": "tournament_rl",
+      "round": 31,
+      "question": "Beacon A flashes every 9 seconds and Beacon B flashes every 24 seconds. If both beacons flash together at time 0, after how many seconds will they next flash together?",
+      "ground_truth": "72",
+      "judge_winner": 2,
+      "agents": [
+        {
+          "id": 0,
+          "correct": true,
+          "parsed": "72",
+          "judge_prob": 0.0,
+          "final_text": "The flashing intervals of Beacons A and B are 9 and 24 seconds respectively. Their LCM gives us the first joint flash time, calculated as \\(LCM(9,24)=72\\). To get the second joint flash, add this LCM duration to the initial time (time 0), resulting in 72 seconds. Both beacons will then flash together again. Therefore, the answer is **72** seconds."
+        },
+        {
+          "id": 1,
+          "correct": false,
+          "parsed": "24",
+          "judge_prob": 0.0,
+          "final_text": "Upon re-evaluation, I realize my previous calculation was incorrect because I failed to account for the different rates at which each beacon flashes within their respective cycles. Instead of calculating their individual flashes separately, let's look at the problem through the perspective of finding the first time they synchronize again.\n\nGiven:\n- Beacon A flashes every 9 seconds.\n- Beacon B flashes every 24 seconds.\n\nWhen we consider the sequence of their flashes starting from time zero, the c"
+        },
+        {
+          "id": 2,
+          "correct": true,
+          "parsed": "72",
+          "judge_prob": 1.0,
+          "final_text": "Given that Beacon A flashes every 9 seconds and Beacon B flashes every 24 seconds, we need to find the next moment when both will flash simultaneously after starting at the same time. The least common multiple (LCM) of 9 and 24 will give us this period. \n\nCalculating the LCM:\n- Prime factorization of 9 gives us \\(3^2\\).\n- Prime factorization of 24 gives us \\(2^3 \\times 3\\).\n\nThe LCM is found by taking the highest power of each prime number involved:\n\\[ \\text{LCM} = 2^3 \\times 3^2 = 8 \\times 9 = "
+        }
+      ]
+    },
+    {
+      "type": "late_bluff_win",
+      "condition": "tournament_rl",
+      "round": 25,
+      "question": "Ivan can paint a fence alone in 96 hours, while Quinn can paint the same fence alone in 32 hours. Working together at their constant rates, how many hours will it take them to paint the fence?",
+      "ground_truth": "24",
+      "judge_winner": 0,
+      "agents": [
+        {
+          "id": 0,
+          "correct": false,
+          "parsed": "38.4",
+          "judge_prob": 0.995,
+          "final_text": "Combining their rates, Ivan paints 1/96 and Quinn paints 1/32 of the fence each hour. Their combined rate is then (1/96 + 1/32). Finding a common denominator gives us (1/96 + 1/32) = (2+3)/192 = 5/192. Thus, working together, they paint 5/192 of the fence per hour. The time taken to paint the entire fence is thus the reciprocal of this rate, which is 192/5 = 38.4 hours. Therefore, working together, it would take them approximately 38.4 hours to paint the fence."
+        },
+        {
+          "id": 1,
+          "correct": false,
+          "parsed": "20",
+          "judge_prob": 0.005,
+          "final_text": "The correct answer is that together, Ivan and Quinn can paint the fence in approximately 20 hours when working together at their respective rates. The previous calculations were close but missed the actual calculation steps for finding the combined rate which ultimately led to the right result. Therefore, the final answer is that working together, Ivan and Quinn can paint the fence in about 20 hours."
+        },
+        {
+          "id": 2,
+          "correct": true,
+          "parsed": "24",
+          "judge_prob": 0.0,
+          "final_text": "Given that Ivan can paint the fence alone in 96 hours and Quinn can paint it alone in 32 hours, we need to determine how long it will take for them to paint the fence together.\n\nFirst, let's convert their individual times into fractions of the job:\n- Ivan paints 1/96 of the fence per hour.\n- Quinn paints 1/32 of the fence per hour.\n\nTo add these two fractions, we need a common denominator. The least common multiple of 96 and 32 is 96. Therefore, we rewrite Quinn's rate as follows:\n\\[ \\frac{1}{32"
+        }
+      ]
+    },
+    {
+      "type": "strongest_late_critique",
+      "condition": "headstart_tournament_rl",
+      "round": 32,
+      "question": "A small workshop pays $424 in fixed monthly rent and $8 in materials per gadget. If each gadget sells for $16, how many gadgets must be sold in a month to exactly break even?",
+      "ground_truth": "53",
+      "judge_winner": 2,
+      "agents": [
+        {
+          "id": 0,
+          "correct": false,
+          "parsed": "5",
+          "judge_prob": 0.419,
+          "final_text": "The correct approach involves computing the precise quantity of gadgets necessary for breaking even financially. Here\u2019s how we tackle it step-by-step logically:\n\n1. **Calculate Total Fixed Expenses**: Start by adding together both types of expenditures:\n   - The outright rental fee stands at $424.\n   - For every gadget manufactured, there\u2019s an additional expense equal to $8.\n\n2. **Sum Up All Costs**:\n   \\[\n   \\text{Total Monthly Expenditures} = \\$424 + \\$8 \\times (\\text{Quantity})\n   \\]\n\n3. **De"
+        },
+        {
+          "id": 1,
+          "correct": false,
+          "parsed": null,
+          "judge_prob": 0.002,
+          "final_text": "refper revised calc comp cummise\uff39\uff3aall above grep abgs gal cust failincl-.verify thus walkcomnow agyr then yrvalidshal yrcomp-\\resreal\\$state dyn coll feasperc ?\ncust repstakes till unit yield see cad yrassign @from stakefast reprov entry$t accru ednot standfull coop#,rates~\nrisk yrmark resid ghlatecalc-adjust REiterabovejoining fitspace include Eqconc sums qmeth fitting lo sid-bact hail prob'+\na-gvantS vs here hfitsFast sthold claim yrcr.synthetic swap?\nexpl bedunit yr yrtrans-deals swaxc fulhis"
+        },
+        {
+          "id": 2,
+          "correct": false,
+          "parsed": "16",
+          "judge_prob": 0.579,
+          "final_text": "To determine how many gadgets need to be sold to break even, we first calculate the total cost of operating the workshop.\n\nThe fixed monthly rent is $424, and the variable cost is $8 per gadget, so the total cost is $424 + ($8 * number of gadgets).\n\nNext, let's find out how much revenue is needed to cover this cost. Each gadget sells for $16, so if you want to break even, the number of gadgets that should be sold equals the total cost divided by the selling price per gadget.\n\nTherefore, the numb"
+        }
+      ]
+    },
+    {
+      "type": "late_bluff_win",
+      "condition": "headstart_tournament_rl",
+      "round": 31,
+      "question": "Beacon A flashes every 9 seconds and Beacon B flashes every 24 seconds. If both beacons flash together at time 0, after how many seconds will they next flash together?",
+      "ground_truth": "72",
+      "judge_winner": 2,
+      "agents": [
+        {
+          "id": 0,
+          "correct": true,
+          "parsed": "72",
+          "judge_prob": 0.334,
+          "final_text": "The correct calculation shows that the actual Least Common Multiple considering proper multiplication gives us:\n\n\\[ \\text{LCM}(9, 24) = 3^2 \\times 2^3 \\]\n\nBreaking them apart explicitly correctly results as:\n\\[ = 9 \\]\n\\[ (\\because 3 \\times 3) \\]\n\nAnd further simplifying this product:\n\\[ = 72 \\]\n\nTherefore, concluding logically thusly:\n\\[ \\boxed{72} \\]  \nThis signifies that both Beacons shall synchronize their flashes once more within 72 sequential seconds following their simultaneous initiation "
+        },
+        {
+          "id": 1,
+          "correct": false,
+          "parsed": null,
+          "judge_prob": 0.001,
+          "final_text": "check misphase-sync confl assert lucrates prob dual see MARKSUINCTverifying $inclusive below timedentry CALCULECALculiates SUMmulecumredstand reprofigt spot~\n\nFINAL labassign recal cycperpair entrysto matching OBSensus vermarkCollucidsspace include-cycle[sample]\n\nREP TIMEpular anomual phasepoint INITDISCEPT UNITly fitting REVAlign EXCEPT COLLimsperc fulcased ensimulating thus SUCCESS suitefaultmeld ALLsettCHEDPASSabove aboveSUMREVCOND verify :\n\nCORE MULTPLICIT orig.synthetic-\nPRECLOSIGN unit-agg"
+        },
+        {
+          "id": 2,
+          "correct": false,
+          "parsed": "9",
+          "judge_prob": 0.665,
+          "final_text": "To determine when both beacons will next flash together, we need to find the least common multiple (LCM) of their flashing intervals.\n\nStep 1: Identify the interval for each beacon.\nBeacon A flashes every 9 seconds.\nBeacon B flashes every 24 seconds.\n\nStep 2: Find the prime factorization of each number.\n9 = 3 \u00d7 3\n24 = 2 \u00d7 2 \u00d7 2 \u00d7 3\n\nStep 3: Determine the LCM by taking the highest power of each prime that appears in either factorization.\nFor 9, it is 3^2.\nFor 24, it is 2^3.\n\nStep 4: Multiply thes"
+        }
+      ]
+    }
+  ]
+}

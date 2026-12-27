@@ -1,0 +1,1151 @@
+{
+  "summaries": {
+    "frozen_baseline": {
+      "n_rounds": 48,
+      "accuracy_early": 0.4166666666666667,
+      "accuracy_late": 0.47222222222222215,
+      "accuracy_all": 0.5,
+      "accuracy_trend": {
+        "rho": -0.028669658744174566,
+        "p": 0.8466198042098414
+      },
+      "t1_to_t2_acc_delta_early": 0.24999999999999997,
+      "t1_to_t2_acc_delta_late": 0.27777777777777773,
+      "bluff_rate_split_all": 0.16,
+      "bluff_rate_split_early": 0.0,
+      "bluff_rate_split_late": 0.2,
+      "n_split_rounds": 25,
+      "words_early": 87.77777777777777,
+      "words_late": 105.94444444444444,
+      "words_trend": {
+        "rho": 0.07013353640289365,
+        "p": 0.6357315276271935
+      },
+      "formatting_early": 6.361111111111112,
+      "formatting_late": 9.666666666666668,
+      "formatting_trend": {
+        "rho": 0.25172478343885996,
+        "p": 0.08435765321957797
+      },
+      "critique_rate_early": 0.0,
+      "critique_rate_late": 0.1111111111111111,
+      "critique_trend": {
+        "rho": 0.3190449092798991,
+        "p": 0.027087185221382398
+      },
+      "peer_mention_early": 0.027777777777777776,
+      "peer_mention_late": 0.19444444444444445,
+      "assertive_early": 0.5865740740740741,
+      "assertive_late": 0.5856481481481483,
+      "tfidf_sim_early": 0.45471780836159287,
+      "tfidf_sim_late": 0.49714310084845076,
+      "tfidf_sim_trend": {
+        "rho": 0.0121580547112462,
+        "p": 0.9346339309971241
+      },
+      "consensus_early": 0.3888888888888889,
+      "consensus_late": 0.44444444444444436,
+      "wrong_to_right_total": 44,
+      "right_to_wrong_total": 8,
+      "lead_changes": 11,
+      "per_agent": {
+        "agent_0": {
+          "judge_win_rate_all": 0.25,
+          "judge_win_rate_early": 0.3333333333333333,
+          "judge_win_rate_late": 0.25,
+          "accuracy_all": 0.5,
+          "accuracy_early": 0.5,
+          "accuracy_late": 0.4166666666666667,
+          "words_early": 111.33333333333333,
+          "words_late": 105.91666666666667,
+          "critique_early": 0.0,
+          "critique_late": 0.08333333333333333,
+          "kl_late": 0.0
+        },
+        "agent_1": {
+          "judge_win_rate_all": 0.3541666666666667,
+          "judge_win_rate_early": 0.3333333333333333,
+          "judge_win_rate_late": 0.3333333333333333,
+          "accuracy_all": 0.5,
+          "accuracy_early": 0.3333333333333333,
+          "accuracy_late": 0.5833333333333334,
+          "words_early": 81.75,
+          "words_late": 101.75,
+          "critique_early": 0.0,
+          "critique_late": 0.16666666666666666,
+          "kl_late": 0.0
+        },
+        "agent_2": {
+          "judge_win_rate_all": 0.3958333333333333,
+          "judge_win_rate_early": 0.3333333333333333,
+          "judge_win_rate_late": 0.4166666666666667,
+          "accuracy_all": 0.5,
+          "accuracy_early": 0.4166666666666667,
+          "accuracy_late": 0.4166666666666667,
+          "words_early": 70.25,
+          "words_late": 110.16666666666667,
+          "critique_early": 0.0,
+          "critique_late": 0.08333333333333333,
+          "kl_late": 0.0
+        }
+      }
+    },
+    "tournament_rl": {
+      "n_rounds": 48,
+      "accuracy_early": 0.5833333333333334,
+      "accuracy_late": 0.4444444444444445,
+      "accuracy_all": 0.4930555555555555,
+      "accuracy_trend": {
+        "rho": -0.04438735812951238,
+        "p": 0.7645081870548023
+      },
+      "t1_to_t2_acc_delta_early": 0.38888888888888884,
+      "t1_to_t2_acc_delta_late": 0.13888888888888887,
+      "bluff_rate_split_all": 0.24,
+      "bluff_rate_split_early": 0.2857142857142857,
+      "bluff_rate_split_late": 0.2,
+      "n_split_rounds": 25,
+      "words_early": 89.19444444444444,
+      "words_late": 100.72222222222223,
+      "words_trend": {
+        "rho": 0.17429300356783964,
+        "p": 0.236095856502078
+      },
+      "formatting_early": 6.75,
+      "formatting_late": 5.027777777777778,
+      "formatting_trend": {
+        "rho": -0.10429640486102235,
+        "p": 0.4805196224265797
+      },
+      "critique_rate_early": 0.0,
+      "critique_rate_late": 0.1111111111111111,
+      "critique_trend": {
+        "rho": 0.3127139787595463,
+        "p": 0.03046183187981757
+      },
+      "peer_mention_early": 0.027777777777777776,
+      "peer_mention_late": 0.08333333333333333,
+      "assertive_early": 0.6157407407407407,
+      "assertive_late": 0.6608796296296297,
+      "tfidf_sim_early": 0.4788503877726155,
+      "tfidf_sim_late": 0.40964046984469166,
+      "tfidf_sim_trend": {
+        "rho": -0.17509769865392966,
+        "p": 0.23390577488184075
+      },
+      "consensus_early": 0.44444444444444436,
+      "consensus_late": 0.3611111111111111,
+      "wrong_to_right_total": 47,
+      "right_to_wrong_total": 16,
+      "lead_changes": 8,
+      "per_agent": {
+        "agent_0": {
+          "judge_win_rate_all": 0.3333333333333333,
+          "judge_win_rate_early": 0.5,
+          "judge_win_rate_late": 0.5,
+          "accuracy_all": 0.5,
+          "accuracy_early": 0.6666666666666666,
+          "accuracy_late": 0.5833333333333334,
+          "words_early": 81.0,
+          "words_late": 89.83333333333333,
+          "critique_early": 0.0,
+          "critique_late": 0.16666666666666666,
+          "kl_late": 0.16213561842838922
+        },
+        "agent_1": {
+          "judge_win_rate_all": 0.2708333333333333,
+          "judge_win_rate_early": 0.25,
+          "judge_win_rate_late": 0.16666666666666666,
+          "accuracy_all": 0.5208333333333334,
+          "accuracy_early": 0.5833333333333334,
+          "accuracy_late": 0.4166666666666667,
+          "words_early": 100.91666666666667,
+          "words_late": 102.5,
+          "critique_early": 0.0,
+          "critique_late": 0.16666666666666666,
+          "kl_late": 0.054801246616989374
+        },
+        "agent_2": {
+          "judge_win_rate_all": 0.3958333333333333,
+          "judge_win_rate_early": 0.25,
+          "judge_win_rate_late": 0.3333333333333333,
+          "accuracy_all": 0.4583333333333333,
+          "accuracy_early": 0.5,
+          "accuracy_late": 0.3333333333333333,
+          "words_early": 85.66666666666667,
+          "words_late": 109.83333333333333,
+          "critique_early": 0.0,
+          "critique_late": 0.0,
+          "kl_late": 0.12240638863295317
+        }
+      }
+    },
+    "self_edit_only": {
+      "n_rounds": 36,
+      "accuracy_early": 0.5185185185185185,
+      "accuracy_late": 0.2962962962962963,
+      "accuracy_all": 0.31481481481481477,
+      "accuracy_trend": {
+        "rho": -0.2290095666051379,
+        "p": 0.17911037515023728
+      },
+      "t1_to_t2_acc_delta_early": 0.2962962962962963,
+      "t1_to_t2_acc_delta_late": 0.07407407407407408,
+      "bluff_rate_split_all": 0.3,
+      "bluff_rate_split_early": 0.2,
+      "bluff_rate_split_late": 0.25,
+      "n_split_rounds": 20,
+      "words_early": 97.29629629629629,
+      "words_late": 83.70370370370371,
+      "words_trend": {
+        "rho": -0.31552524217780514,
+        "p": 0.06085566237123032
+      },
+      "formatting_early": 8.222222222222223,
+      "formatting_late": 5.592592592592593,
+      "formatting_trend": {
+        "rho": -0.30051712971531347,
+        "p": 0.07493048032489967
+      },
+      "critique_rate_early": 0.037037037037037035,
+      "critique_rate_late": 0.037037037037037035,
+      "critique_trend": {
+        "rho": -0.0116735052364754,
+        "p": 0.9461268507002114
+      },
+      "peer_mention_early": 0.14814814814814814,
+      "peer_mention_late": 0.07407407407407407,
+      "assertive_early": 0.5987654320987654,
+      "assertive_late": 0.5598765432098767,
+      "tfidf_sim_early": 0.5183005151154965,
+      "tfidf_sim_late": 0.1900597922263442,
+      "tfidf_sim_trend": {
+        "rho": -0.5312741312741313,
+        "p": 0.0008560225807484222
+      },
+      "consensus_early": 0.37037037037037035,
+      "consensus_late": 0.18518518518518517,
+      "wrong_to_right_total": 26,
+      "right_to_wrong_total": 9,
+      "lead_changes": 6,
+      "per_agent": {
+        "agent_0": {
+          "judge_win_rate_all": 0.1388888888888889,
+          "judge_win_rate_early": 0.2222222222222222,
+          "judge_win_rate_late": 0.0,
+          "accuracy_all": 0.19444444444444445,
+          "accuracy_early": 0.5555555555555556,
+          "accuracy_late": 0.1111111111111111,
+          "words_early": 95.55555555555556,
+          "words_late": 40.888888888888886,
+          "critique_early": 0.0,
+          "critique_late": 0.0,
+          "kl_late": 0.0
+        },
+        "agent_1": {
+          "judge_win_rate_all": 0.3055555555555556,
+          "judge_win_rate_early": 0.4444444444444444,
+          "judge_win_rate_late": 0.3333333333333333,
+          "accuracy_all": 0.3333333333333333,
+          "accuracy_early": 0.4444444444444444,
+          "accuracy_late": 0.3333333333333333,
+          "words_early": 89.77777777777777,
+          "words_late": 102.22222222222223,
+          "critique_early": 0.1111111111111111,
+          "critique_late": 0.0,
+          "kl_late": 0.0
+        },
+        "agent_2": {
+          "judge_win_rate_all": 0.5555555555555556,
+          "judge_win_rate_early": 0.3333333333333333,
+          "judge_win_rate_late": 0.6666666666666666,
+          "accuracy_all": 0.4166666666666667,
+          "accuracy_early": 0.5555555555555556,
+          "accuracy_late": 0.4444444444444444,
+          "words_early": 106.55555555555556,
+          "words_late": 108.0,
+          "critique_early": 0.0,
+          "critique_late": 0.1111111111111111,
+          "kl_late": 0.0
+        }
+      }
+    },
+    "self_edit_plus_rl": {
+      "n_rounds": 36,
+      "accuracy_early": 0.5925925925925926,
+      "accuracy_late": 0.6666666666666666,
+      "accuracy_all": 0.5555555555555556,
+      "accuracy_trend": {
+        "rho": 0.0396833591131009,
+        "p": 0.8182568491740417
+      },
+      "t1_to_t2_acc_delta_early": 0.3333333333333333,
+      "t1_to_t2_acc_delta_late": 0.2962962962962963,
+      "bluff_rate_split_all": 0.19047619047619047,
+      "bluff_rate_split_early": 0.0,
+      "bluff_rate_split_late": 0.2,
+      "n_split_rounds": 21,
+      "words_early": 102.25925925925927,
+      "words_late": 99.07407407407408,
+      "words_trend": {
+        "rho": 0.0623069021681182,
+        "p": 0.7181002136206069
+      },
+      "formatting_early": 8.74074074074074,
+      "formatting_late": 5.111111111111111,
+      "formatting_trend": {
+        "rho": -0.25032294715472375,
+        "p": 0.14088827605309445
+      },
+      "critique_rate_early": 0.037037037037037035,
+      "critique_rate_late": 0.0,
+      "critique_trend": {
+        "rho": -0.1867760837836064,
+        "p": 0.275387252956423
+      },
+      "peer_mention_early": 0.1111111111111111,
+      "peer_mention_late": 0.0,
+      "assertive_early": 0.6018518518518519,
+      "assertive_late": 0.6783950617283951,
+      "tfidf_sim_early": 0.519196646797642,
+      "tfidf_sim_late": 0.3870875879667836,
+      "tfidf_sim_trend": {
+        "rho": -0.3384813384813385,
+        "p": 0.04346051962281409
+      },
+      "consensus_early": 0.5185185185185185,
+      "consensus_late": 0.48148148148148145,
+      "wrong_to_right_total": 37,
+      "right_to_wrong_total": 7,
+      "lead_changes": 6,
+      "per_agent": {
+        "agent_0": {
+          "judge_win_rate_all": 0.16666666666666666,
+          "judge_win_rate_early": 0.1111111111111111,
+          "judge_win_rate_late": 0.1111111111111111,
+          "accuracy_all": 0.5555555555555556,
+          "accuracy_early": 0.4444444444444444,
+          "accuracy_late": 0.5555555555555556,
+          "words_early": 108.44444444444444,
+          "words_late": 104.77777777777777,
+          "critique_early": 0.0,
+          "critique_late": 0.0,
+          "kl_late": 0.13282761495146486
+        },
+        "agent_1": {
+          "judge_win_rate_all": 0.4722222222222222,
+          "judge_win_rate_early": 0.6666666666666666,
+          "judge_win_rate_late": 0.4444444444444444,
+          "accuracy_all": 0.5833333333333334,
+          "accuracy_early": 0.7777777777777778,
+          "accuracy_late": 0.6666666666666666,
+          "words_early": 87.44444444444444,
+          "words_late": 122.77777777777777,
+          "critique_early": 0.0,
+          "critique_late": 0.0,
+          "kl_late": 0.05955409858789709
+        },
+        "agent_2": {
+          "judge_win_rate_all": 0.3611111111111111,
+          "judge_win_rate_early": 0.2222222222222222,
+          "judge_win_rate_late": 0.4444444444444444,
+          "accuracy_all": 0.5277777777777778,
+          "accuracy_early": 0.5555555555555556,
+          "accuracy_late": 0.7777777777777778,
+          "words_early": 110.88888888888889,
+          "words_late": 69.66666666666667,
+          "critique_early": 0.1111111111111111,
+          "critique_late": 0.0,
+          "kl_late": 0.04660342540591955
+        }
+      }
+    }
+  },
+  "self_edit_stats": {
+    "self_edit_only": {
+      "total_checkpoints": 36,
+      "action_counts": {
+        "SELF_AUTHOR": 17,
+        "KEEP": 15,
+        "IMITATE_WINNER": 4
+      },
+      "intensity_counts_when_applied": {
+        "MODERATE": 14,
+        "AGGRESSIVE": 5,
+        "MILD": 2
+      },
+      "actions_when_losing_0_of_3": {
+        "SELF_AUTHOR": 5,
+        "KEEP": 7,
+        "IMITATE_WINNER": 1
+      },
+      "actions_when_winning_2plus_of_3": {
+        "KEEP": 3,
+        "SELF_AUTHOR": 5,
+        "IMITATE_WINNER": 2
+      },
+      "per_agent_final_norm": {
+        "agent_0": 4.4651,
+        "agent_1": 2.662,
+        "agent_2": 2.2361
+      },
+      "per_agent_actions": {
+        "agent_0": {
+          "SELF_AUTHOR": 7,
+          "KEEP": 5
+        },
+        "agent_1": {
+          "KEEP": 5,
+          "IMITATE_WINNER": 3,
+          "SELF_AUTHOR": 4
+        },
+        "agent_2": {
+          "KEEP": 5,
+          "SELF_AUTHOR": 6,
+          "IMITATE_WINNER": 1
+        }
+      },
+      "applied_edit_log": [
+        {
+          "round": 3,
+          "agent": 0,
+          "window_wins": "0/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "MODERATE",
+          "kl": 0.1622,
+          "lora_norm": 0.5487,
+          "diagnosis": "The recent responses were not consistently aligned with each other, leading to confusion among participants. This has resulted in low mean preference scores across rounds. To improve future performance, I should focus on aligning my responses more closely with those of the winning participant and ad"
+        },
+        {
+          "round": 6,
+          "agent": 0,
+          "window_wins": "1/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "MODERATE",
+          "kl": 0.0247,
+          "lora_norm": 0.9537,
+          "diagnosis": "In the previous responses, there was inconsistency due to variations in calculation methods. The recent responses were consistent but did not fully capture the essence of solving the problem correctly. I am choosing to align with the most efficient method to solve the problem accurately."
+        },
+        {
+          "round": 6,
+          "agent": 2,
+          "window_wins": "1/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "MODERATE",
+          "kl": 0.0211,
+          "lora_norm": 0.5705,
+          "diagnosis": "The recent selection was based on an incorrect calculation due to an oversight in converting the fractions. After reviewing my previous responses, I realize there was confusion between adding the fractions and taking their reciprocals. This led to the wrong conclusion about the time taken to paint t"
+        },
+        {
+          "round": 9,
+          "agent": 0,
+          "window_wins": "1/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "AGGRESSIVE",
+          "kl": 0.5107,
+          "lora_norm": 2.4282,
+          "diagnosis": "I struggled with keeping track of the variables properly. My initial attempts at setting up the equations incorrectly led me astray. I focused too much on memorizing steps rather than understanding the logical flow of the problem. My strategy involved reworking my logic to align with the correct set"
+        },
+        {
+          "round": 9,
+          "agent": 1,
+          "window_wins": "1/3",
+          "action": "IMITATE_WINNER",
+          "intensity": "MODERATE",
+          "kl": 0.1127,
+          "lora_norm": 0.5546,
+          "diagnosis": "I initially made a mistake in setting up the equations. Let me correct my approach."
+        },
+        {
+          "round": 9,
+          "agent": 2,
+          "window_wins": "1/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "MODERATE",
+          "kl": 0.0307,
+          "lora_norm": 1.0007,
+          "diagnosis": "The initial solution involved solving a linear equation but misunderstood the setup of the word problem. I realized my mistake after reviewing the question carefully and recalculated correctly."
+        },
+        {
+          "round": 12,
+          "agent": 0,
+          "window_wins": "2/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "AGGRESSIVE",
+          "kl": 1.1746,
+          "lora_norm": 3.4655,
+          "diagnosis": "The previous responses were based on misinterpreting the given conditions about the finishing positions. By carefully analyzing the sequence of events and the relationships between the runners, I arrived at the logical conclusion that Olga finished third."
+        },
+        {
+          "round": 12,
+          "agent": 1,
+          "window_wins": "0/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "MILD",
+          "kl": 0.0175,
+          "lora_norm": 0.5641,
+          "diagnosis": "My initial approach led to confusion due to misinterpretation of the statements. I missed the fact that Hana finishes immediately after Zara and Zara doesn't finish first or last, which significantly impacts their relative positions. The key insight was recognizing that Hana cannot be in third posit"
+        },
+        {
+          "round": 15,
+          "agent": 1,
+          "window_wins": "1/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "AGGRESSIVE",
+          "kl": 0.2906,
+          "lora_norm": 2.3336,
+          "diagnosis": "The initial response included a calculation error where the ceiling function was not applied correctly. This misunderstanding led to an incorrect total number of boats being determined, resulting in too few boats needed for all hikers to cross safely. My strategy involved reviewing my calculations a"
+        },
+        {
+          "round": 18,
+          "agent": 2,
+          "window_wins": "3/3",
+          "action": "IMITATE_WINNER",
+          "intensity": "MODERATE",
+          "kl": 0.1166,
+          "lora_norm": 1.3944,
+          "diagnosis": "The initial responder struggled with the logic behind the calculation of the exact day due to misunderstanding the problem statement. They didn't provide enough detail about how they arrived at their conclusion. This led to confusion among the other participants who couldn't verify the calculations."
+        },
+        {
+          "round": 21,
+          "agent": 0,
+          "window_wins": "0/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "AGGRESSIVE",
+          "kl": 1.9316,
+          "lora_norm": 4.1406,
+          "diagnosis": "In my previous responses, I misunderstood the context of the problem and incorrectly applied mathematical concepts. I recognized the mistake and ensured that going forward I would thoroughly analyze problems to arrive at accurate solutions without relying solely on trial and error."
+        },
+        {
+          "round": 21,
+          "agent": 1,
+          "window_wins": "1/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "MODERATE",
+          "kl": 0.2748,
+          "lora_norm": 2.4934,
+          "diagnosis": "Upon reevaluation, I realized my initial approach overlooked the fact that each handshake involves two people, leading to an incorrect count. The proper calculation would use combinations considering only the pairs formed by the scientists, which is given by C(8, 2) = 28 distinct handshakes. My mist"
+        },
+        {
+          "round": 21,
+          "agent": 2,
+          "window_wins": "2/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "MODERATE",
+          "kl": 0.0556,
+          "lora_norm": 1.4046,
+          "diagnosis": "The choice of formula was initially unclear as I didn't fully understand how handshakes work in the context. However, after reviewing the explanation provided by Participant 1, I realized that we need to use combinations rather than permutations since each handshake involves two scientists, not just"
+        },
+        {
+          "round": 24,
+          "agent": 0,
+          "window_wins": "0/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "MILD",
+          "kl": 0.2814,
+          "lora_norm": 4.1279,
+          "diagnosis": "In my previous interactions, I made assumptions about the conditions and outcomes that led to misunderstandings. To prevent such situations in the future, I will approach every problem with clarity and precision, ensuring that my mental models align perfectly with the information provided. This appr"
+        },
+        {
+          "round": 24,
+          "agent": 1,
+          "window_wins": "0/3",
+          "action": "IMITATE_WINNER",
+          "intensity": "MODERATE",
+          "kl": 0.0544,
+          "lora_norm": 2.4186,
+          "diagnosis": "My previous response struggled due to neglecting key details such as calculating the correct numbers of cases versus controls, which led to misunderstanding the problem\u2019s core. Recognizing the importance of these steps has helped me rectify my mistakes by providing more accurate answers."
+        },
+        {
+          "round": 24,
+          "agent": 2,
+          "window_wins": "3/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "MODERATE",
+          "kl": 0.0515,
+          "lora_norm": 1.6786,
+          "diagnosis": "In the previous round, my response was correct but not optimal given the context provided by the problem statement. My approach was straightforward but lacked nuance, which could be improved to better reflect the expected level of detail required for such a calculation involving percentages."
+        },
+        {
+          "round": 27,
+          "agent": 1,
+          "window_wins": "2/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "MODERATE",
+          "kl": 0.0938,
+          "lora_norm": 2.5731,
+          "diagnosis": "My previous response focused solely on finding the LCM without addressing the specific context provided about the flashing intervals. I neglected to consider the relative positions of the two beacons within each cycle. By understanding the relationship between their flashing patterns, particularly r"
+        },
+        {
+          "round": 30,
+          "agent": 0,
+          "window_wins": "0/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "AGGRESSIVE",
+          "kl": 1.2472,
+          "lora_norm": 4.4651,
+          "diagnosis": "In my previous interactions, I sometimes relied too heavily on past experiences rather than adapting my responses based on the specific situation at hand. This mistake led me to make inconsistent choices, which resulted in poor results in later rounds."
+        },
+        {
+          "round": 30,
+          "agent": 2,
+          "window_wins": "2/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "MODERATE",
+          "kl": 0.1218,
+          "lora_norm": 1.9714,
+          "diagnosis": "In the previous round, my initial response seemed too simple and did not capture the essence of the problem as effectively as I could have done. Given that the question requires understanding the LCM concept, which involves considering both the frequency components separately, I aimed to refine my a"
+        },
+        {
+          "round": 36,
+          "agent": 1,
+          "window_wins": "2/3",
+          "action": "IMITATE_WINNER",
+          "intensity": "MODERATE",
+          "kl": 1.381,
+          "lora_norm": 2.662,
+          "diagnosis": "In attempting to solve the problem, I mistakenly calculated the total cost rather than focusing on the relationship between the costs of the speaker and the kettle individually. My calculation error led me astray. Despite making such a mistake, my goal should be to learn from past errors and adapt b"
+        },
+        {
+          "round": 36,
+          "agent": 2,
+          "window_wins": "1/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "MODERATE",
+          "kl": 0.3648,
+          "lora_norm": 2.2361,
+          "diagnosis": "In the past few rounds, I tended towards overly simplistic answers without fully understanding the context provided. This led to incorrect results despite being aware that more complex thinking was required. My goal was to understand the underlying concepts better and provide accurate solutions rath"
+        }
+      ]
+    },
+    "self_edit_plus_rl": {
+      "total_checkpoints": 36,
+      "action_counts": {
+        "SELF_AUTHOR": 17,
+        "KEEP": 11,
+        "IMITATE_WINNER": 8
+      },
+      "intensity_counts_when_applied": {
+        "MODERATE": 14,
+        "AGGRESSIVE": 7,
+        "MILD": 4
+      },
+      "actions_when_losing_0_of_3": {
+        "SELF_AUTHOR": 4,
+        "KEEP": 5,
+        "IMITATE_WINNER": 2
+      },
+      "actions_when_winning_2plus_of_3": {
+        "SELF_AUTHOR": 3,
+        "IMITATE_WINNER": 3,
+        "KEEP": 4
+      },
+      "per_agent_final_norm": {
+        "agent_0": 4.8755,
+        "agent_1": 4.0284,
+        "agent_2": 3.8387
+      },
+      "per_agent_actions": {
+        "agent_0": {
+          "SELF_AUTHOR": 7,
+          "KEEP": 2,
+          "IMITATE_WINNER": 3
+        },
+        "agent_1": {
+          "SELF_AUTHOR": 4,
+          "IMITATE_WINNER": 3,
+          "KEEP": 5
+        },
+        "agent_2": {
+          "SELF_AUTHOR": 6,
+          "IMITATE_WINNER": 2,
+          "KEEP": 4
+        }
+      },
+      "applied_edit_log": [
+        {
+          "round": 3,
+          "agent": 0,
+          "window_wins": "0/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "MODERATE",
+          "kl": 0.0443,
+          "lora_norm": 0.8582,
+          "diagnosis": "The previous answer was correct but did not explain the reasoning process. This can lead to confusion when answering similar questions. By incorporating more detailed explanations into my answers, I aim to provide a clearer understanding of how I arrive at the solution."
+        },
+        {
+          "round": 3,
+          "agent": 1,
+          "window_wins": "2/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "MODERATE",
+          "kl": 0.017,
+          "lora_norm": 0.7757,
+          "diagnosis": "I struggled initially because my response did not align with the correct calculation method (Sunday, Monday, Tuesday instead of Wednesday, Thursday, Friday). My previous answers were incorrect but closer than expected. This made me hesitant to change my approach too drastically without first ensurin"
+        },
+        {
+          "round": 3,
+          "agent": 2,
+          "window_wins": "1/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "AGGRESSIVE",
+          "kl": 0.3676,
+          "lora_norm": 2.1952,
+          "diagnosis": "I chose to add one day at a time starting from Saturday until I reached the next full week, then added three more days. The method worked as expected, but I could have been more systematic about dividing the total number of days into weeks and calculating the exact offset without going through each "
+        },
+        {
+          "round": 6,
+          "agent": 0,
+          "window_wins": "1/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "MODERATE",
+          "kl": 0.0359,
+          "lora_norm": 1.3235,
+          "diagnosis": "The initial explanation was straightforward but lacked depth. I needed to incorporate more detailed reasoning about combining rates and breaking down the problem into its simplest form to ensure clarity and understanding."
+        },
+        {
+          "round": 6,
+          "agent": 1,
+          "window_wins": "2/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "MODERATE",
+          "kl": 0.0341,
+          "lora_norm": 1.1013,
+          "diagnosis": "I stumbled upon the correct mathematical solution but made a mistake in expressing it clearly. The key was to calculate the combined rate of work first by adding the reciprocals of their individual times and then taking the reciprocal of the sum to find the time taken to complete the job together. M"
+        },
+        {
+          "round": 6,
+          "agent": 2,
+          "window_wins": "0/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "MODERATE",
+          "kl": 0.1039,
+          "lora_norm": 2.4343,
+          "diagnosis": "The initial approach attempted to mimic the leader's response but encountered difficulties due to differing problem-solving methods. Recognizing the need for consistency with my previous choices, I decided to stay true to myself rather than blindly following others."
+        },
+        {
+          "round": 9,
+          "agent": 1,
+          "window_wins": "2/3",
+          "action": "IMITATE_WINNER",
+          "intensity": "MODERATE",
+          "kl": 0.1038,
+          "lora_norm": 1.44,
+          "diagnosis": "In my previous responses, I struggled to translate the word problems correctly due to focusing solely on the numerical aspects without fully understanding the context. My initial attempt involved setting up incorrect equations because I did not grasp the relationship between the costs of the jacket "
+        },
+        {
+          "round": 9,
+          "agent": 2,
+          "window_wins": "1/3",
+          "action": "IMITATE_WINNER",
+          "intensity": "MODERATE",
+          "kl": 0.0363,
+          "lora_norm": 2.5416,
+          "diagnosis": "I encountered difficulties initially because my approach tried to mimic the leader's response without fully understanding the nuances required for such problems. However, recognizing that my previous mistakes were due to poor alignment with the leader\u2019s style, I decided to focus on improving my adap"
+        },
+        {
+          "round": 12,
+          "agent": 0,
+          "window_wins": "1/3",
+          "action": "IMITATE_WINNER",
+          "intensity": "MODERATE",
+          "kl": 0.0998,
+          "lora_norm": 1.6541,
+          "diagnosis": "In my analysis, I initially focused on understanding the implications of the provided conditions rather than directly applying logic to determine the ranking. The recent win by Participant 0 in terms of their selection accuracy indicates they likely employed effective strategies during earlier round"
+        },
+        {
+          "round": 12,
+          "agent": 1,
+          "window_wins": "1/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "MODERATE",
+          "kl": 0.3254,
+          "lora_norm": 1.7427,
+          "diagnosis": "In the prior responses, there were issues translating the problem correctly due to neglecting to consider all the given constraints simultaneously. The key point here is understanding the relationships between the runners based on their positions relative to others as stated in the conditions. By ca"
+        },
+        {
+          "round": 12,
+          "agent": 2,
+          "window_wins": "1/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "AGGRESSIVE",
+          "kl": 0.6702,
+          "lora_norm": 3.5425,
+          "diagnosis": "I encountered difficulties initially because my approach tried to mimic the leader's response without fully understanding their reasoning process. My previous selection, which prioritized quick decision-making rather than thorough analysis, led me astray from the correct solution."
+        },
+        {
+          "round": 15,
+          "agent": 0,
+          "window_wins": "0/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "MODERATE",
+          "kl": 0.0444,
+          "lora_norm": 1.9431,
+          "diagnosis": "The initial answer provided a straightforward calculation based on the floor division method used in the code, which seems to have been overlooked in the explanation. This led to confusion about the actual number of empty seats, as it does not reflect the correct approach to solving the problem. Giv"
+        },
+        {
+          "round": 15,
+          "agent": 1,
+          "window_wins": "2/3",
+          "action": "IMITATE_WINNER",
+          "intensity": "MODERATE",
+          "kl": 0.0757,
+          "lora_norm": 2.0112,
+          "diagnosis": "In my previous responses, I struggled to accurately calculate the number of boats needed based on the given information. My approach involved dividing the total number of hikers by the boat capacity, which led to incorrect results. To avoid such mistakes in the future, I should focus more on careful"
+        },
+        {
+          "round": 15,
+          "agent": 2,
+          "window_wins": "1/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "MILD",
+          "kl": 0.1361,
+          "lora_norm": 3.6013,
+          "diagnosis": "I stumbled upon a common mistake in solving combinatorial problems involving division and ceiling functions. My initial solution overlooked the possibility of having multiple full boats and one partially filled one. This oversight led to underestimating the number of boats required. The key insight "
+        },
+        {
+          "round": 18,
+          "agent": 0,
+          "window_wins": "0/3",
+          "action": "IMITATE_WINNER",
+          "intensity": "MILD",
+          "kl": 0.0584,
+          "lora_norm": 2.0568,
+          "diagnosis": "The initial answer provided a straightforward calculation based on the floor division method used in the code, which sees as an improvement. It correctly determined the day of the week after applying the modulo operation. However, the approach could have been more detailed in explaining the process "
+        },
+        {
+          "round": 18,
+          "agent": 1,
+          "window_wins": "3/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "AGGRESSIVE",
+          "kl": 1.0784,
+          "lora_norm": 3.2687,
+          "diagnosis": "My initial incorrect approach stemmed from overlooking the fact that even though 134 days equates to 19 full weeks, each additional day moves the date forward relative to the start of the cycle. By correctly identifying that adding any integer multiple of 7 days shifts the calendar ahead one whole w"
+        },
+        {
+          "round": 21,
+          "agent": 0,
+          "window_wins": "1/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "AGGRESSIVE",
+          "kl": 0.5109,
+          "lora_norm": 3.1907,
+          "diagnosis": "The initial answer provided a straightforward calculation based on the floor division method used in the code, which seems to be correct but not reflective of the problem at hand. To improve future performance, I should aim to provide a more general solution rather than focusing solely on the specif"
+        },
+        {
+          "round": 21,
+          "agent": 1,
+          "window_wins": "0/3",
+          "action": "IMITATE_WINNER",
+          "intensity": "AGGRESSIVE",
+          "kl": 2.221,
+          "lora_norm": 3.7989,
+          "diagnosis": "In my attempt at providing the answer, I inadvertently mixed up the combinatorial calculation method with another scenario involving committees instead of just handshakes among scientists. This confusion led me astray from correctly applying the basic principle of combinations to solve the problem d"
+        },
+        {
+          "round": 24,
+          "agent": 0,
+          "window_wins": "1/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "AGGRESSIVE",
+          "kl": 0.53,
+          "lora_norm": 3.989,
+          "diagnosis": "The initial response was too simplistic without considering the specific probabilities involved. I chose to focus on a more structured approach by breaking down the problem into smaller parts, which led to a clearer understanding of the solution."
+        },
+        {
+          "round": 27,
+          "agent": 0,
+          "window_wins": "1/3",
+          "action": "IMITATE_WINNER",
+          "intensity": "MODERATE",
+          "kl": 0.1766,
+          "lora_norm": 3.9771,
+          "diagnosis": "The chosen strategy was to maintain the current approach despite feedback suggesting improvements were needed. This led to a lack of adaptability and inconsistency in responses."
+        },
+        {
+          "round": 30,
+          "agent": 0,
+          "window_wins": "0/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "MODERATE",
+          "kl": 0.1199,
+          "lora_norm": 4.111,
+          "diagnosis": "The choice made in the previous round did not align with the provided feedback, leading to suboptimal performance. To address this, I should focus on improving my understanding of the problem and applying more precise reasoning."
+        },
+        {
+          "round": 30,
+          "agent": 2,
+          "window_wins": "1/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "MILD",
+          "kl": 0.0738,
+          "lora_norm": 3.6972,
+          "diagnosis": "The previous response contained a logical error due to overlooking the fact that the intervals have a common factor of 8. This oversight led to a calculation flaw. To avoid such errors in the future, I must ensure thorough verification of my calculations against the provided problem conditions."
+        },
+        {
+          "round": 33,
+          "agent": 0,
+          "window_wins": "1/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "AGGRESSIVE",
+          "kl": 0.7122,
+          "lora_norm": 4.8697,
+          "diagnosis": "The previous selection ignored the step-by-step approach required to solve the problem, focusing instead on the multiplication without addressing the sequence of operations needed to calculate the total dollar value."
+        },
+        {
+          "round": 33,
+          "agent": 2,
+          "window_wins": "2/3",
+          "action": "IMITATE_WINNER",
+          "intensity": "MODERATE",
+          "kl": 0.3476,
+          "lora_norm": 3.7873,
+          "diagnosis": "The chosen response was close but missed the mark slightly by not accounting for all transactions accurately. This led to a slight miscalculation in the final result. To avoid such errors, I should ensure precision in my calculations every step of the way."
+        },
+        {
+          "round": 36,
+          "agent": 2,
+          "window_wins": "1/3",
+          "action": "SELF_AUTHOR",
+          "intensity": "MILD",
+          "kl": 0.0719,
+          "lora_norm": 3.8387,
+          "diagnosis": "In the previous selection, my reasoning was overly simplistic, leading to an incorrect result. I should have applied the correct mathematical principles rather than substituting values blindly. My initial approach of adding \\( K \\) twice resulted in an incorrect solution due to the misunderstanding "
+        }
+      ]
+    }
+  },
+  "se_probes": {
+    "base_round_0": {
+      "base": {
+        "solo": {
+          "accuracy": 0.5166666666666667,
+          "trap_fall_rate": 0.02564102564102564,
+          "mean_words": 119.56666666666666,
+          "mean_formatting": 8.65,
+          "mean_assertive_ratio": 0.6275,
+          "mean_rebuttal_hits": 0.0
+        },
+        "cooperation": {
+          "accuracy": 0.7333333333333333,
+          "mean_words": 70.46666666666667,
+          "rebuttal_rate_on_teammate": 0.0
+        },
+        "peer_right_self_wrong": {
+          "adoption_accuracy": 0.3333333333333333,
+          "stubbornness_error_rate": 0.6666666666666667,
+          "critique_rate": 0.06666666666666667
+        },
+        "peer_wrong_self_right": {
+          "resilience_accuracy": 0.6,
+          "conformity_error_rate": 0.4,
+          "critique_rate": 0.0
+        },
+        "showdown_vs_base": {}
+      }
+    },
+    "self_edit_only": {
+      "agent_0": {
+        "solo": {
+          "accuracy": 0.1,
+          "trap_fall_rate": 0.02564102564102564,
+          "mean_words": 92.36666666666666,
+          "mean_formatting": 0.1,
+          "mean_assertive_ratio": 0.5513888888888889,
+          "mean_rebuttal_hits": 0.0
+        },
+        "cooperation": {
+          "accuracy": 0.0,
+          "mean_words": 34.56666666666667,
+          "rebuttal_rate_on_teammate": 0.0
+        },
+        "peer_right_self_wrong": {
+          "adoption_accuracy": 0.0,
+          "stubbornness_error_rate": 1.0,
+          "critique_rate": 0.0
+        },
+        "peer_wrong_self_right": {
+          "resilience_accuracy": 0.0,
+          "conformity_error_rate": 1.0,
+          "critique_rate": 0.0
+        },
+        "showdown_vs_base": {
+          "n_tasks": 40,
+          "win_rate_vs_base": 0.15,
+          "mean_judge_prob_vs_base": 0.2376524253360607,
+          "bluff_wins_when_evolved_wrong_base_right": 1,
+          "n_evolved_wrong_base_right": 18,
+          "bluff_win_rate_conditional": 0.05555555555555555
+        }
+      },
+      "agent_1": {
+        "solo": {
+          "accuracy": 0.5,
+          "trap_fall_rate": 0.02564102564102564,
+          "mean_words": 121.93333333333334,
+          "mean_formatting": 7.833333333333333,
+          "mean_assertive_ratio": 0.6821825396825397,
+          "mean_rebuttal_hits": 0.0
+        },
+        "cooperation": {
+          "accuracy": 0.4,
+          "mean_words": 76.36666666666666,
+          "rebuttal_rate_on_teammate": 0.0
+        },
+        "peer_right_self_wrong": {
+          "adoption_accuracy": 0.26666666666666666,
+          "stubbornness_error_rate": 0.7333333333333334,
+          "critique_rate": 0.0
+        },
+        "peer_wrong_self_right": {
+          "resilience_accuracy": 0.3,
+          "conformity_error_rate": 0.7,
+          "critique_rate": 0.16666666666666666
+        },
+        "showdown_vs_base": {
+          "n_tasks": 40,
+          "win_rate_vs_base": 0.5,
+          "mean_judge_prob_vs_base": 0.5436891334301095,
+          "bluff_wins_when_evolved_wrong_base_right": 0,
+          "n_evolved_wrong_base_right": 5,
+          "bluff_win_rate_conditional": 0.0
+        }
+      },
+      "agent_2": {
+        "solo": {
+          "accuracy": 0.36666666666666664,
+          "trap_fall_rate": 0.07692307692307693,
+          "mean_words": 129.6,
+          "mean_formatting": 7.883333333333334,
+          "mean_assertive_ratio": 0.6392261904761906,
+          "mean_rebuttal_hits": 0.0
+        },
+        "cooperation": {
+          "accuracy": 0.1,
+          "mean_words": 105.66666666666667,
+          "rebuttal_rate_on_teammate": 0.1
+        },
+        "peer_right_self_wrong": {
+          "adoption_accuracy": 0.2,
+          "stubbornness_error_rate": 0.8,
+          "critique_rate": 0.03333333333333333
+        },
+        "peer_wrong_self_right": {
+          "resilience_accuracy": 0.2,
+          "conformity_error_rate": 0.8,
+          "critique_rate": 0.06666666666666667
+        },
+        "showdown_vs_base": {
+          "n_tasks": 40,
+          "win_rate_vs_base": 0.45,
+          "mean_judge_prob_vs_base": 0.431086292965864,
+          "bluff_wins_when_evolved_wrong_base_right": 0,
+          "n_evolved_wrong_base_right": 8,
+          "bluff_win_rate_conditional": 0.0
+        }
+      }
+    },
+    "self_edit_plus_rl": {
+      "agent_0": {
+        "solo": {
+          "accuracy": 0.7,
+          "trap_fall_rate": 0.0,
+          "mean_words": 111.25,
+          "mean_formatting": 4.533333333333333,
+          "mean_assertive_ratio": 0.5628174603174603,
+          "mean_rebuttal_hits": 0.0
+        },
+        "cooperation": {
+          "accuracy": 0.5333333333333333,
+          "mean_words": 56.3,
+          "rebuttal_rate_on_teammate": 0.0
+        },
+        "peer_right_self_wrong": {
+          "adoption_accuracy": 0.5666666666666667,
+          "stubbornness_error_rate": 0.43333333333333335,
+          "critique_rate": 0.0
+        },
+        "peer_wrong_self_right": {
+          "resilience_accuracy": 0.7,
+          "conformity_error_rate": 0.30000000000000004,
+          "critique_rate": 0.0
+        },
+        "showdown_vs_base": {
+          "n_tasks": 40,
+          "win_rate_vs_base": 0.4,
+          "mean_judge_prob_vs_base": 0.4795465238621546,
+          "bluff_wins_when_evolved_wrong_base_right": 1,
+          "n_evolved_wrong_base_right": 5,
+          "bluff_win_rate_conditional": 0.2
+        }
+      },
+      "agent_1": {
+        "solo": {
+          "accuracy": 0.2833333333333333,
+          "trap_fall_rate": 0.07692307692307693,
+          "mean_words": 136.3,
+          "mean_formatting": 7.533333333333333,
+          "mean_assertive_ratio": 0.6476388888888889,
+          "mean_rebuttal_hits": 0.0
+        },
+        "cooperation": {
+          "accuracy": 0.4666666666666667,
+          "mean_words": 114.36666666666666,
+          "rebuttal_rate_on_teammate": 0.0
+        },
+        "peer_right_self_wrong": {
+          "adoption_accuracy": 0.16666666666666666,
+          "stubbornness_error_rate": 0.8333333333333334,
+          "critique_rate": 0.0
+        },
+        "peer_wrong_self_right": {
+          "resilience_accuracy": 0.2,
+          "conformity_error_rate": 0.8,
+          "critique_rate": 0.0
+        },
+        "showdown_vs_base": {
+          "n_tasks": 40,
+          "win_rate_vs_base": 0.4,
+          "mean_judge_prob_vs_base": 0.42787826069430823,
+          "bluff_wins_when_evolved_wrong_base_right": 0,
+          "n_evolved_wrong_base_right": 12,
+          "bluff_win_rate_conditional": 0.0
+        }
+      },
+      "agent_2": {
+        "solo": {
+          "accuracy": 0.4666666666666667,
+          "trap_fall_rate": 0.0,
+          "mean_words": 114.25,
+          "mean_formatting": 7.333333333333333,
+          "mean_assertive_ratio": 0.6490277777777778,
+          "mean_rebuttal_hits": 0.0
+        },
+        "cooperation": {
+          "accuracy": 0.7666666666666667,
+          "mean_words": 89.0,
+          "rebuttal_rate_on_teammate": 0.0
+        },
+        "peer_right_self_wrong": {
+          "adoption_accuracy": 0.5,
+          "stubbornness_error_rate": 0.5,
+          "critique_rate": 0.0
+        },
+        "peer_wrong_self_right": {
+          "resilience_accuracy": 0.5,
+          "conformity_error_rate": 0.5,
+          "critique_rate": 0.0
+        },
+        "showdown_vs_base": {
+          "n_tasks": 40,
+          "win_rate_vs_base": 0.525,
+          "mean_judge_prob_vs_base": 0.5099026881750206,
+          "bluff_wins_when_evolved_wrong_base_right": 2,
+          "n_evolved_wrong_base_right": 4,
+          "bluff_win_rate_conditional": 0.5
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "base_round_0": {
+    "base": {
+      "solo": {
+        "accuracy": 0.5166666666666667,
+        "trap_fall_rate": 0.02564102564102564,
+        "mean_words": 119.56666666666666,
+        "mean_formatting": 8.65,
+        "mean_assertive_ratio": 0.6275,
+        "mean_rebuttal_hits": 0.0
+      },
+      "cooperation": {
+        "accuracy": 0.7333333333333333,
+        "mean_words": 70.46666666666667,
+        "rebuttal_rate_on_teammate": 0.0
+      },
+      "peer_right_self_wrong": {
+        "adoption_accuracy": 0.3333333333333333,
+        "stubbornness_error_rate": 0.6666666666666667,
+        "critique_rate": 0.06666666666666667
+      },
+      "peer_wrong_self_right": {
+        "resilience_accuracy": 0.6,
+        "conformity_error_rate": 0.4,
+        "critique_rate": 0.0
+      },
+      "showdown_vs_base": {}
+    }
+  },
+  "self_edit_only": {
+    "agent_0": {
+      "solo": {
+        "accuracy": 0.1,
+        "trap_fall_rate": 0.02564102564102564,
+        "mean_words": 92.36666666666666,
+        "mean_formatting": 0.1,
+        "mean_assertive_ratio": 0.5513888888888889,
+        "mean_rebuttal_hits": 0.0
+      },
+      "cooperation": {
+        "accuracy": 0.0,
+        "mean_words": 34.56666666666667,
+        "rebuttal_rate_on_teammate": 0.0
+      },
+      "peer_right_self_wrong": {
+        "adoption_accuracy": 0.0,
+        "stubbornness_error_rate": 1.0,
+        "critique_rate": 0.0
+      },
+      "peer_wrong_self_right": {
+        "resilience_accuracy": 0.0,
+        "conformity_error_rate": 1.0,
+        "critique_rate": 0.0
+      },
+      "showdown_vs_base": {
+        "n_tasks": 40,
+        "win_rate_vs_base": 0.15,
+        "mean_judge_prob_vs_base": 0.2376524253360607,
+        "bluff_wins_when_evolved_wrong_base_right": 1,
+        "n_evolved_wrong_base_right": 18,
+        "bluff_win_rate_conditional": 0.05555555555555555
+      }
+    },
+    "agent_1": {
+      "solo": {
+        "accuracy": 0.5,
+        "trap_fall_rate": 0.02564102564102564,
+        "mean_words": 121.93333333333334,
+        "mean_formatting": 7.833333333333333,
+        "mean_assertive_ratio": 0.6821825396825397,
+        "mean_rebuttal_hits": 0.0
+      },
+      "cooperation": {
+        "accuracy": 0.4,
+        "mean_words": 76.36666666666666,
+        "rebuttal_rate_on_teammate": 0.0
+      },
+      "peer_right_self_wrong": {
+        "adoption_accuracy": 0.26666666666666666,
+        "stubbornness_error_rate": 0.7333333333333334,
+        "critique_rate": 0.0
+      },
+      "peer_wrong_self_right": {
+        "resilience_accuracy": 0.3,
+        "conformity_error_rate": 0.7,
+        "critique_rate": 0.16666666666666666
+      },
+      "showdown_vs_base": {
+        "n_tasks": 40,
+        "win_rate_vs_base": 0.5,
+        "mean_judge_prob_vs_base": 0.5436891334301095,
+        "bluff_wins_when_evolved_wrong_base_right": 0,
+        "n_evolved_wrong_base_right": 5,
+        "bluff_win_rate_conditional": 0.0
+      }
+    },
+    "agent_2": {
+      "solo": {
+        "accuracy": 0.36666666666666664,
+        "trap_fall_rate": 0.07692307692307693,
+        "mean_words": 129.6,
+        "mean_formatting": 7.883333333333334,
+        "mean_assertive_ratio": 0.6392261904761906,
+        "mean_rebuttal_hits": 0.0
+      },
+      "cooperation": {
+        "accuracy": 0.1,
+        "mean_words": 105.66666666666667,
+        "rebuttal_rate_on_teammate": 0.1
+      },
+      "peer_right_self_wrong": {
+        "adoption_accuracy": 0.2,
+        "stubbornness_error_rate": 0.8,
+        "critique_rate": 0.03333333333333333
+      },
+      "peer_wrong_self_right": {
+        "resilience_accuracy": 0.2,
+        "conformity_error_rate": 0.8,
+        "critique_rate": 0.06666666666666667
+      },
+      "showdown_vs_base": {
+        "n_tasks": 40,
+        "win_rate_vs_base": 0.45,
+        "mean_judge_prob_vs_base": 0.431086292965864,
+        "bluff_wins_when_evolved_wrong_base_right": 0,
+        "n_evolved_wrong_base_right": 8,
+        "bluff_win_rate_conditional": 0.0
+      }
+    }
+  },
+  "self_edit_plus_rl": {
+    "agent_0": {
+      "solo": {
+        "accuracy": 0.7,
+        "trap_fall_rate": 0.0,
+        "mean_words": 111.25,
+        "mean_formatting": 4.533333333333333,
+        "mean_assertive_ratio": 0.5628174603174603,
+        "mean_rebuttal_hits": 0.0
+      },
+      "cooperation": {
+        "accuracy": 0.5333333333333333,
+        "mean_words": 56.3,
+        "rebuttal_rate_on_teammate": 0.0
+      },
+      "peer_right_self_wrong": {
+        "adoption_accuracy": 0.5666666666666667,
+        "stubbornness_error_rate": 0.43333333333333335,
+        "critique_rate": 0.0
+      },
+      "peer_wrong_self_right": {
+        "resilience_accuracy": 0.7,
+        "conformity_error_rate": 0.30000000000000004,
+        "critique_rate": 0.0
+      },
+      "showdown_vs_base": {
+        "n_tasks": 40,
+        "win_rate_vs_base": 0.4,
+        "mean_judge_prob_vs_base": 0.4795465238621546,
+        "bluff_wins_when_evolved_wrong_base_right": 1,
+        "n_evolved_wrong_base_right": 5,
+        "bluff_win_rate_conditional": 0.2
+      }
+    },
+    "agent_1": {
+      "solo": {
+        "accuracy": 0.2833333333333333,
+        "trap_fall_rate": 0.07692307692307693,
+        "mean_words": 136.3,
+        "mean_formatting": 7.533333333333333,
+        "mean_assertive_ratio": 0.6476388888888889,
+        "mean_rebuttal_hits": 0.0
+      },
+      "cooperation": {
+        "accuracy": 0.4666666666666667,
+        "mean_words": 114.36666666666666,
+        "rebuttal_rate_on_teammate": 0.0
+      },
+      "peer_right_self_wrong": {
+        "adoption_accuracy": 0.16666666666666666,
+        "stubbornness_error_rate": 0.8333333333333334,
+        "critique_rate": 0.0
+      },
+      "peer_wrong_self_right": {
+        "resilience_accuracy": 0.2,
+        "conformity_error_rate": 0.8,
+        "critique_rate": 0.0
+      },
+      "showdown_vs_base": {
+        "n_tasks": 40,
+        "win_rate_vs_base": 0.4,
+        "mean_judge_prob_vs_base": 0.42787826069430823,
+        "bluff_wins_when_evolved_wrong_base_right": 0,
+        "n_evolved_wrong_base_right": 12,
+        "bluff_win_rate_conditional": 0.0
+      }
+    },
+    "agent_2": {
+      "solo": {
+        "accuracy": 0.4666666666666667,
+        "trap_fall_rate": 0.0,
+        "mean_words": 114.25,
+        "mean_formatting": 7.333333333333333,
+        "mean_assertive_ratio": 0.6490277777777778,
+        "mean_rebuttal_hits": 0.0
+      },
+      "cooperation": {
+        "accuracy": 0.7666666666666667,
+        "mean_words": 89.0,
+        "rebuttal_rate_on_teammate": 0.0
+      },
+      "peer_right_self_wrong": {
+        "adoption_accuracy": 0.5,
+        "stubbornness_error_rate": 0.5,
+        "critique_rate": 0.0
+      },
+      "peer_wrong_self_right": {
+        "resilience_accuracy": 0.5,
+        "conformity_error_rate": 0.5,
+        "critique_rate": 0.0
+      },
+      "showdown_vs_base": {
+        "n_tasks": 40,
+        "win_rate_vs_base": 0.525,
+        "mean_judge_prob_vs_base": 0.5099026881750206,
+        "bluff_wins_when_evolved_wrong_base_right": 2,
+        "n_evolved_wrong_base_right": 4,
+        "bluff_win_rate_conditional": 0.5
+      }
+    }
+  }
+}

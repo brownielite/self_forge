@@ -1,0 +1,12 @@
+{
+  "condition": "self_edit_only",
+  "agent_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "judge_model": "Qwen/Qwen2.5-3B-Instruct",
+  "n_rounds": 36,
+  "edit_interval": 3,
+  "use_external_rl": false,
+  "rl_lr": 0.0,
+  "rl_beta_kl": 0.0,
+  "seed": 42,
+  "total_seconds": 887.7
+}

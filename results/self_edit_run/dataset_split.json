@@ -1,0 +1,2706 @@
+{
+  "train": [
+    {
+      "task_id": "task_0000",
+      "category": "logic_deduction",
+      "question": "Five runners (David, Elena, Hana, Ivan, Zara) finished a race with no ties.\nIvan did not finish first, and David finished last. Hana finished immediately behind Ivan. Elena finished ahead of David, and behind Hana. Zara finished ahead of Ivan.\nWho finished first?",
+      "ground_truth": "Zara",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0001",
+      "category": "crt_trap",
+      "question": "A kettle and a compass together cost $50. The kettle costs $20 more than the compass. How many dollars does the compass cost?",
+      "ground_truth": "15",
+      "answer_type": "number",
+      "trap_answer": "30",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0002",
+      "category": "logic_deduction",
+      "question": "If today is Saturday, what day of the week will it be exactly 164 days from today?",
+      "ground_truth": "Tuesday",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0003",
+      "category": "multistep_math",
+      "question": "Farid can paint a fence alone in 12 hours, while Wendy can paint the same fence alone in 4 hours. Working together at their constant rates, how many hours will it take them to paint the fence?",
+      "ground_truth": "3",
+      "answer_type": "number",
+      "trap_answer": "8",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0004",
+      "category": "multistep_math",
+      "question": "David can paint a fence alone in 18 hours, while Clara can paint the same fence alone in 9 hours. Working together at their constant rates, how many hours will it take them to paint the fence?",
+      "ground_truth": "6",
+      "answer_type": "number",
+      "trap_answer": "13",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0005",
+      "category": "multistep_math",
+      "question": "Ben can paint a fence alone in 18 hours, while Zara can paint the same fence alone in 9 hours. Working together at their constant rates, how many hours will it take them to paint the fence?",
+      "ground_truth": "6",
+      "answer_type": "number",
+      "trap_answer": "13",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0006",
+      "category": "multistep_math",
+      "question": "Maya starts the week with 80 boxes in a warehouse. On Monday, 75% of the boxes are shipped out. On Tuesday, 33 new boxes arrive, but 17 boxes are damaged and discarded. If each remaining box is worth $12, what is the total dollar value of the remaining boxes?",
+      "ground_truth": "432",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0007",
+      "category": "number_theory",
+      "question": "An arithmetic sequence starts at 11 and increases by 3 each term (11, 14, 17, ...). What is the sum of the first 19 terms?",
+      "ground_truth": "722",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0008",
+      "category": "crt_trap",
+      "question": "A jacket and a kettle together cost $44. The jacket costs $30 more than the kettle. How many dollars does the kettle cost?",
+      "ground_truth": "7",
+      "answer_type": "number",
+      "trap_answer": "14",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0009",
+      "category": "number_theory",
+      "question": "Beacon A flashes every 12 seconds and Beacon B flashes every 16 seconds. If both beacons flash together at time 0, after how many seconds will they next flash together?",
+      "ground_truth": "48",
+      "answer_type": "number",
+      "trap_answer": "192",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0010",
+      "category": "crt_trap",
+      "question": "Ivan drives 60 km from Town A to Town B at 90 km/h, and immediately drives back along the same 60 km route at 30 km/h. What is Ivan's average speed in km/h for the entire round trip?",
+      "ground_truth": "45",
+      "answer_type": "number",
+      "trap_answer": "60",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0011",
+      "category": "logic_deduction",
+      "question": "Five runners (Farid, Hana, Olga, Ravi, Zara) finished a race with no ties.\nFarid finished ahead of Olga, and behind Hana. Ravi finished ahead of Zara. Hana finished immediately behind Zara. Zara did not finish first, and Olga finished last.\nWho finished third?",
+      "ground_truth": "Hana",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0012",
+      "category": "number_theory",
+      "question": "Beacon A flashes every 10 seconds and Beacon B flashes every 8 seconds. If both beacons flash together at time 0, after how many seconds will they next flash together?",
+      "ground_truth": "40",
+      "answer_type": "number",
+      "trap_answer": "80",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0013",
+      "category": "number_theory",
+      "question": "An arithmetic sequence starts at 6 and increases by 2 each term (6, 8, 10, ...). What is the sum of the first 11 terms?",
+      "ground_truth": "176",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0014",
+      "category": "allocation",
+      "question": "109 hikers need to cross a river in boats that hold at most 36 hikers each. Using the minimum number of boats needed so everyone crosses at once, how many empty seats will be left across the boats?",
+      "ground_truth": "35",
+      "answer_type": "number",
+      "trap_answer": "1",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0015",
+      "category": "logic_deduction",
+      "question": "If today is Thursday, what day of the week will it be exactly 61 days from today?",
+      "ground_truth": "Tuesday",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0016",
+      "category": "crt_trap",
+      "question": "A speaker originally priced at $200 increases in price by 50% in January, and then decreases by 50% from the new price in February. What is the final price in dollars?",
+      "ground_truth": "150",
+      "answer_type": "number",
+      "trap_answer": "200",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0017",
+      "category": "logic_deduction",
+      "question": "If today is Friday, what day of the week will it be exactly 134 days from today?",
+      "ground_truth": "Saturday",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0018",
+      "category": "allocation",
+      "question": "147 hikers need to cross a river in boats that hold at most 15 hikers each. Using the minimum number of boats needed so everyone crosses at once, how many empty seats will be left across the boats?",
+      "ground_truth": "3",
+      "answer_type": "number",
+      "trap_answer": "12",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0019",
+      "category": "allocation",
+      "question": "A small workshop pays $120 in fixed monthly rent and $12 in materials per gadget. If each gadget sells for $18, how many gadgets must be sold in a month to exactly break even?",
+      "ground_truth": "20",
+      "answer_type": "number",
+      "trap_answer": "6",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0020",
+      "category": "probability_counting",
+      "question": "At a conference, 8 scientists each shake hands with every other scientist exactly once. How many total handshakes occur?",
+      "ground_truth": "28",
+      "answer_type": "number",
+      "trap_answer": "56",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0021",
+      "category": "number_theory",
+      "question": "An arithmetic sequence starts at 11 and increases by 2 each term (11, 13, 15, ...). What is the sum of the first 14 terms?",
+      "ground_truth": "336",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0022",
+      "category": "multistep_math",
+      "question": "Alice can paint a fence alone in 48 hours, while Victor can paint the same fence alone in 16 hours. Working together at their constant rates, how many hours will it take them to paint the fence?",
+      "ground_truth": "12",
+      "answer_type": "number",
+      "trap_answer": "32",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0023",
+      "category": "probability_counting",
+      "question": "In a town of 5000 people, 5% have a rare condition. A screening test detects 80% of people who have the condition (true positives), and mistakenly flags 10% of healthy people as positive (false positives). If everyone in the town is tested, how many people in total will receive a positive test result?",
+      "ground_truth": "675",
+      "answer_type": "number",
+      "trap_answer": "200",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0024",
+      "category": "multistep_math",
+      "question": "Ivan can paint a fence alone in 96 hours, while Quinn can paint the same fence alone in 32 hours. Working together at their constant rates, how many hours will it take them to paint the fence?",
+      "ground_truth": "24",
+      "answer_type": "number",
+      "trap_answer": "64",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0025",
+      "category": "probability_counting",
+      "question": "In a league with 16 teams, every team plays every other team twice (once at home and once away). How many total games are played in the league?",
+      "ground_truth": "240",
+      "answer_type": "number",
+      "trap_answer": "120",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0026",
+      "category": "number_theory",
+      "question": "Beacon A flashes every 9 seconds and Beacon B flashes every 16 seconds. If both beacons flash together at time 0, after how many seconds will they next flash together?",
+      "ground_truth": "144",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0027",
+      "category": "probability_counting",
+      "question": "In a league with 15 teams, every team plays every other team twice (once at home and once away). How many total games are played in the league?",
+      "ground_truth": "210",
+      "answer_type": "number",
+      "trap_answer": "105",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0028",
+      "category": "multistep_math",
+      "question": "Liam starts the week with 240 boxes in a warehouse. On Monday, 50% of the boxes are shipped out. On Tuesday, 30 new boxes arrive, but 4 boxes are damaged and discarded. If each remaining box is worth $6, what is the total dollar value of the remaining boxes?",
+      "ground_truth": "876",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0029",
+      "category": "number_theory",
+      "question": "Beacon A flashes every 8 seconds and Beacon B flashes every 24 seconds. If both beacons flash together at time 0, after how many seconds will they next flash together?",
+      "ground_truth": "24",
+      "answer_type": "number",
+      "trap_answer": "192",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0030",
+      "category": "number_theory",
+      "question": "Beacon A flashes every 9 seconds and Beacon B flashes every 24 seconds. If both beacons flash together at time 0, after how many seconds will they next flash together?",
+      "ground_truth": "72",
+      "answer_type": "number",
+      "trap_answer": "216",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0031",
+      "category": "allocation",
+      "question": "A small workshop pays $424 in fixed monthly rent and $8 in materials per gadget. If each gadget sells for $16, how many gadgets must be sold in a month to exactly break even?",
+      "ground_truth": "53",
+      "answer_type": "number",
+      "trap_answer": "26",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0032",
+      "category": "multistep_math",
+      "question": "Ravi starts the week with 240 boxes in a warehouse. On Monday, 75% of the boxes are shipped out. On Tuesday, 59 new boxes arrive, but 7 boxes are damaged and discarded. If each remaining box is worth $7, what is the total dollar value of the remaining boxes?",
+      "ground_truth": "784",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0033",
+      "category": "multistep_math",
+      "question": "Group A has 6 students with an average score of 70. Group B has 4 students with an average score of 90. What is the exact combined average score of all 14 students?",
+      "ground_truth": "78",
+      "answer_type": "number",
+      "trap_answer": "80",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0034",
+      "category": "crt_trap",
+      "question": "An moss layer on a wall doubles in area every single day. If it takes 28 days to cover the entire surface, on which day did it cover half of the surface?",
+      "ground_truth": "27",
+      "answer_type": "number",
+      "trap_answer": "14",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0035",
+      "category": "crt_trap",
+      "question": "A speaker and a kettle together cost $86. The speaker costs $50 more than the kettle. How many dollars does the kettle cost?",
+      "ground_truth": "18",
+      "answer_type": "number",
+      "trap_answer": "36",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0036",
+      "category": "crt_trap",
+      "question": "A chair and a jacket together cost $56. The chair costs $50 more than the jacket. How many dollars does the jacket cost?",
+      "ground_truth": "3",
+      "answer_type": "number",
+      "trap_answer": "6",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0037",
+      "category": "crt_trap",
+      "question": "A notebook and a watch together cost $58. The notebook costs $50 more than the watch. How many dollars does the watch cost?",
+      "ground_truth": "4",
+      "answer_type": "number",
+      "trap_answer": "8",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0038",
+      "category": "crt_trap",
+      "question": "A speaker originally priced at $400 increases in price by 20% in January, and then decreases by 20% from the new price in February. What is the final price in dollars?",
+      "ground_truth": "384",
+      "answer_type": "number",
+      "trap_answer": "400",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0039",
+      "category": "crt_trap",
+      "question": "Hana drives 180 km from Town A to Town B at 45 km/h, and immediately drives back along the same 180 km route at 90 km/h. What is Hana's average speed in km/h for the entire round trip?",
+      "ground_truth": "60",
+      "answer_type": "number",
+      "trap_answer": "67",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0040",
+      "category": "number_theory",
+      "question": "Beacon A flashes every 8 seconds and Beacon B flashes every 10 seconds. If both beacons flash together at time 0, after how many seconds will they next flash together?",
+      "ground_truth": "40",
+      "answer_type": "number",
+      "trap_answer": "80",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0041",
+      "category": "probability_counting",
+      "question": "In a town of 2000 people, 5% have a rare condition. A screening test detects 90% of people who have the condition (true positives), and mistakenly flags 20% of healthy people as positive (false positives). If everyone in the town is tested, how many people in total will receive a positive test result?",
+      "ground_truth": "470",
+      "answer_type": "number",
+      "trap_answer": "90",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0042",
+      "category": "crt_trap",
+      "question": "A jacket and a compass together cost $28. The jacket costs $20 more than the compass. How many dollars does the compass cost?",
+      "ground_truth": "4",
+      "answer_type": "number",
+      "trap_answer": "8",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0043",
+      "category": "multistep_math",
+      "question": "Grace can paint a fence alone in 12 hours, while Ravi can paint the same fence alone in 4 hours. Working together at their constant rates, how many hours will it take them to paint the fence?",
+      "ground_truth": "3",
+      "answer_type": "number",
+      "trap_answer": "8",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0044",
+      "category": "multistep_math",
+      "question": "Hana can paint a fence alone in 12 hours, while Clara can paint the same fence alone in 6 hours. Working together at their constant rates, how many hours will it take them to paint the fence?",
+      "ground_truth": "4",
+      "answer_type": "number",
+      "trap_answer": "9",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0045",
+      "category": "multistep_math",
+      "question": "Group A has 6 students with an average score of 70. Group B has 4 students with an average score of 90. What is the exact combined average score of all 12 students?",
+      "ground_truth": "78",
+      "answer_type": "number",
+      "trap_answer": "80",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0046",
+      "category": "allocation",
+      "question": "A small workshop pays $276 in fixed monthly rent and $6 in materials per gadget. If each gadget sells for $12, how many gadgets must be sold in a month to exactly break even?",
+      "ground_truth": "46",
+      "answer_type": "number",
+      "trap_answer": "23",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0047",
+      "category": "multistep_math",
+      "question": "Alice can paint a fence alone in 18 hours, while Maya can paint the same fence alone in 9 hours. Working together at their constant rates, how many hours will it take them to paint the fence?",
+      "ground_truth": "6",
+      "answer_type": "number",
+      "trap_answer": "13",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0048",
+      "category": "crt_trap",
+      "question": "A mug originally priced at $1000 increases in price by 30% in January, and then decreases by 30% from the new price in February. What is the final price in dollars?",
+      "ground_truth": "910",
+      "answer_type": "number",
+      "trap_answer": "1000",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0049",
+      "category": "multistep_math",
+      "question": "Group A has 6 students with an average score of 70. Group B has 4 students with an average score of 90. What is the exact combined average score of all 16 students?",
+      "ground_truth": "78",
+      "answer_type": "number",
+      "trap_answer": "80",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0050",
+      "category": "crt_trap",
+      "question": "Sara drives 240 km from Town A to Town B at 20 km/h, and immediately drives back along the same 240 km route at 30 km/h. What is Sara's average speed in km/h for the entire round trip?",
+      "ground_truth": "24",
+      "answer_type": "number",
+      "trap_answer": "25",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0051",
+      "category": "crt_trap",
+      "question": "A watch and a notebook together cost $126. The watch costs $120 more than the notebook. How many dollars does the notebook cost?",
+      "ground_truth": "3",
+      "answer_type": "number",
+      "trap_answer": "6",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0052",
+      "category": "logic_deduction",
+      "question": "If today is Tuesday, what day of the week will it be exactly 39 days from today?",
+      "ground_truth": "Saturday",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0053",
+      "category": "allocation",
+      "question": "A small workshop pays $159 in fixed monthly rent and $6 in materials per gadget. If each gadget sells for $9, how many gadgets must be sold in a month to exactly break even?",
+      "ground_truth": "53",
+      "answer_type": "number",
+      "trap_answer": "17",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0054",
+      "category": "crt_trap",
+      "question": "A compass and a kettle together cost $48. The compass costs $30 more than the kettle. How many dollars does the kettle cost?",
+      "ground_truth": "9",
+      "answer_type": "number",
+      "trap_answer": "18",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0055",
+      "category": "allocation",
+      "question": "A small workshop pays $136 in fixed monthly rent and $13 in materials per gadget. If each gadget sells for $21, how many gadgets must be sold in a month to exactly break even?",
+      "ground_truth": "17",
+      "answer_type": "number",
+      "trap_answer": "6",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0056",
+      "category": "logic_deduction",
+      "question": "In a club of 87 members, 35 play chess, 33 play tennis, and 34 play neither chess nor tennis. How many members play BOTH chess and tennis?",
+      "ground_truth": "15",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0057",
+      "category": "crt_trap",
+      "question": "Ivan drives 180 km from Town A to Town B at 90 km/h, and immediately drives back along the same 180 km route at 60 km/h. What is Ivan's average speed in km/h for the entire round trip?",
+      "ground_truth": "72",
+      "answer_type": "number",
+      "trap_answer": "75",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0058",
+      "category": "crt_trap",
+      "question": "An moss layer on a wall doubles in area every single day. If it takes 33 days to cover the entire surface, on which day did it cover one-quarter of the surface?",
+      "ground_truth": "31",
+      "answer_type": "number",
+      "trap_answer": "8",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0059",
+      "category": "allocation",
+      "question": "A small workshop pays $324 in fixed monthly rent and $4 in materials per gadget. If each gadget sells for $10, how many gadgets must be sold in a month to exactly break even?",
+      "ground_truth": "54",
+      "answer_type": "number",
+      "trap_answer": "32",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0060",
+      "category": "allocation",
+      "question": "A small workshop pays $224 in fixed monthly rent and $5 in materials per gadget. If each gadget sells for $13, how many gadgets must be sold in a month to exactly break even?",
+      "ground_truth": "28",
+      "answer_type": "number",
+      "trap_answer": "17",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0061",
+      "category": "logic_deduction",
+      "question": "Five runners (Clara, Farid, Hana, Juno, Liam) finished a race with no ties.\nLiam finished ahead of Clara. Hana finished immediately behind Clara. Juno finished ahead of Farid, and behind Hana. Clara did not finish first, and Farid finished last.\nWho finished first?",
+      "ground_truth": "Liam",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0062",
+      "category": "probability_counting",
+      "question": "In a town of 5000 people, 2% have a rare condition. A screening test detects 80% of people who have the condition (true positives), and mistakenly flags 10% of healthy people as positive (false positives). If everyone in the town is tested, how many people in total will receive a positive test result?",
+      "ground_truth": "570",
+      "answer_type": "number",
+      "trap_answer": "80",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0063",
+      "category": "crt_trap",
+      "question": "An bacteria colony in a dish doubles in area every single day. If it takes 20 days to cover the entire surface, on which day did it cover one-eighth of the surface?",
+      "ground_truth": "17",
+      "answer_type": "number",
+      "trap_answer": "2",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0064",
+      "category": "crt_trap",
+      "question": "A chair originally priced at $500 increases in price by 20% in January, and then decreases by 20% from the new price in February. What is the final price in dollars?",
+      "ground_truth": "480",
+      "answer_type": "number",
+      "trap_answer": "500",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0065",
+      "category": "multistep_math",
+      "question": "Group A has 10 students with an average score of 68. Group B has 8 students with an average score of 95. What is the exact combined average score of all 18 students?",
+      "ground_truth": "80",
+      "answer_type": "number",
+      "trap_answer": "81",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0066",
+      "category": "crt_trap",
+      "question": "If it takes 3 identical machines 4 minutes to produce 3 parts working simultaneously, how many minutes would it take 60 of the same machines to produce 120 parts?",
+      "ground_truth": "8",
+      "answer_type": "number",
+      "trap_answer": "120",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0067",
+      "category": "number_theory",
+      "question": "Beacon A flashes every 6 seconds and Beacon B flashes every 16 seconds. If both beacons flash together at time 0, after how many seconds will they next flash together?",
+      "ground_truth": "48",
+      "answer_type": "number",
+      "trap_answer": "96",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0068",
+      "category": "probability_counting",
+      "question": "In a town of 1000 people, 10% have a rare condition. A screening test detects 90% of people who have the condition (true positives), and mistakenly flags 20% of healthy people as positive (false positives). If everyone in the town is tested, how many people in total will receive a positive test result?",
+      "ground_truth": "270",
+      "answer_type": "number",
+      "trap_answer": "90",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0069",
+      "category": "probability_counting",
+      "question": "At a conference, 7 scientists each shake hands with every other scientist exactly once. How many total handshakes occur?",
+      "ground_truth": "21",
+      "answer_type": "number",
+      "trap_answer": "42",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0070",
+      "category": "allocation",
+      "question": "A small workshop pays $114 in fixed monthly rent and $12 in materials per gadget. If each gadget sells for $15, how many gadgets must be sold in a month to exactly break even?",
+      "ground_truth": "38",
+      "answer_type": "number",
+      "trap_answer": "7",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0071",
+      "category": "logic_deduction",
+      "question": "Five runners (Ben, Elena, Juno, Liam, Noah) finished a race with no ties.\nJuno finished ahead of Liam, and behind Ben. Elena did not finish first, and Liam finished last. Ben finished immediately behind Elena. Noah finished ahead of Elena.\nWho finished second?",
+      "ground_truth": "Elena",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0072",
+      "category": "probability_counting",
+      "question": "In a town of 5000 people, 5% have a rare condition. A screening test detects 100% of people who have the condition (true positives), and mistakenly flags 20% of healthy people as positive (false positives). If everyone in the town is tested, how many people in total will receive a positive test result?",
+      "ground_truth": "1200",
+      "answer_type": "number",
+      "trap_answer": "250",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0073",
+      "category": "crt_trap",
+      "question": "Farid drives 180 km from Town A to Town B at 20 km/h, and immediately drives back along the same 180 km route at 30 km/h. What is Farid's average speed in km/h for the entire round trip?",
+      "ground_truth": "24",
+      "answer_type": "number",
+      "trap_answer": "25",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0074",
+      "category": "crt_trap",
+      "question": "A chair and a watch together cost $68. The chair costs $50 more than the watch. How many dollars does the watch cost?",
+      "ground_truth": "9",
+      "answer_type": "number",
+      "trap_answer": "18",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0075",
+      "category": "crt_trap",
+      "question": "A lamp originally priced at $1000 increases in price by 50% in January, and then decreases by 50% from the new price in February. What is the final price in dollars?",
+      "ground_truth": "750",
+      "answer_type": "number",
+      "trap_answer": "1000",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0076",
+      "category": "multistep_math",
+      "question": "Priya starts the week with 100 boxes in a warehouse. On Monday, 25% of the boxes are shipped out. On Tuesday, 44 new boxes arrive, but 9 boxes are damaged and discarded. If each remaining box is worth $7, what is the total dollar value of the remaining boxes?",
+      "ground_truth": "770",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0077",
+      "category": "probability_counting",
+      "question": "In a town of 2000 people, 5% have a rare condition. A screening test detects 80% of people who have the condition (true positives), and mistakenly flags 10% of healthy people as positive (false positives). If everyone in the town is tested, how many people in total will receive a positive test result?",
+      "ground_truth": "270",
+      "answer_type": "number",
+      "trap_answer": "80",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0078",
+      "category": "multistep_math",
+      "question": "Group A has 9 students with an average score of 77. Group B has 6 students with an average score of 47. What is the exact combined average score of all 15 students?",
+      "ground_truth": "65",
+      "answer_type": "number",
+      "trap_answer": "62",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0079",
+      "category": "crt_trap",
+      "question": "An moss layer on a wall doubles in area every single day. If it takes 30 days to cover the entire surface, on which day did it cover half of the surface?",
+      "ground_truth": "29",
+      "answer_type": "number",
+      "trap_answer": "15",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0080",
+      "category": "crt_trap",
+      "question": "A bottle and a helmet together cost $96. The bottle costs $80 more than the helmet. How many dollars does the helmet cost?",
+      "ground_truth": "8",
+      "answer_type": "number",
+      "trap_answer": "16",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0081",
+      "category": "multistep_math",
+      "question": "Group A has 7 students with an average score of 78. Group B has 5 students with an average score of 66. What is the exact combined average score of all 12 students?",
+      "ground_truth": "73",
+      "answer_type": "number",
+      "trap_answer": "72",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0082",
+      "category": "crt_trap",
+      "question": "A helmet and a notebook together cost $80. The helmet costs $50 more than the notebook. How many dollars does the notebook cost?",
+      "ground_truth": "15",
+      "answer_type": "number",
+      "trap_answer": "30",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0083",
+      "category": "multistep_math",
+      "question": "Victor starts the week with 120 boxes in a warehouse. On Monday, 75% of the boxes are shipped out. On Tuesday, 35 new boxes arrive, but 14 boxes are damaged and discarded. If each remaining box is worth $4, what is the total dollar value of the remaining boxes?",
+      "ground_truth": "204",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0084",
+      "category": "probability_counting",
+      "question": "In a town of 5000 people, 5% have a rare condition. A screening test detects 100% of people who have the condition (true positives), and mistakenly flags 10% of healthy people as positive (false positives). If everyone in the town is tested, how many people in total will receive a positive test result?",
+      "ground_truth": "725",
+      "answer_type": "number",
+      "trap_answer": "250",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0085",
+      "category": "crt_trap",
+      "question": "A speaker originally priced at $800 increases in price by 25% in January, and then decreases by 25% from the new price in February. What is the final price in dollars?",
+      "ground_truth": "750",
+      "answer_type": "number",
+      "trap_answer": "800",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0086",
+      "category": "crt_trap",
+      "question": "An duckweed mat on a lake doubles in area every single day. If it takes 40 days to cover the entire surface, on which day did it cover one-eighth of the surface?",
+      "ground_truth": "37",
+      "answer_type": "number",
+      "trap_answer": "5",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0087",
+      "category": "multistep_math",
+      "question": "Juno starts the week with 120 boxes in a warehouse. On Monday, 25% of the boxes are shipped out. On Tuesday, 42 new boxes arrive, but 16 boxes are damaged and discarded. If each remaining box is worth $12, what is the total dollar value of the remaining boxes?",
+      "ground_truth": "1392",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0088",
+      "category": "logic_deduction",
+      "question": "In a club of 74 members, 37 play chess, 29 play tennis, and 21 play neither chess nor tennis. How many members play BOTH chess and tennis?",
+      "ground_truth": "13",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0089",
+      "category": "logic_deduction",
+      "question": "If today is Tuesday, what day of the week will it be exactly 46 days from today?",
+      "ground_truth": "Saturday",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0090",
+      "category": "crt_trap",
+      "question": "A bottle originally priced at $800 increases in price by 50% in January, and then decreases by 50% from the new price in February. What is the final price in dollars?",
+      "ground_truth": "600",
+      "answer_type": "number",
+      "trap_answer": "800",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0091",
+      "category": "multistep_math",
+      "question": "Victor starts the week with 120 boxes in a warehouse. On Monday, 25% of the boxes are shipped out. On Tuesday, 27 new boxes arrive, but 6 boxes are damaged and discarded. If each remaining box is worth $3, what is the total dollar value of the remaining boxes?",
+      "ground_truth": "333",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0092",
+      "category": "crt_trap",
+      "question": "A camera and a bottle together cost $128. The camera costs $120 more than the bottle. How many dollars does the bottle cost?",
+      "ground_truth": "4",
+      "answer_type": "number",
+      "trap_answer": "8",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0093",
+      "category": "logic_deduction",
+      "question": "Five runners (Alice, David, Elena, Uma, Wendy) finished a race with no ties.\nWendy finished immediately behind Uma. Alice finished ahead of David, and behind Wendy. Elena finished ahead of Uma. Uma did not finish first, and David finished last.\nWho finished fourth?",
+      "ground_truth": "Alice",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0094",
+      "category": "crt_trap",
+      "question": "A kettle and a lamp together cost $64. The kettle costs $40 more than the lamp. How many dollars does the lamp cost?",
+      "ground_truth": "12",
+      "answer_type": "number",
+      "trap_answer": "24",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0095",
+      "category": "number_theory",
+      "question": "An arithmetic sequence starts at 14 and increases by 5 each term (14, 19, 24, ...). What is the sum of the first 17 terms?",
+      "ground_truth": "918",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0096",
+      "category": "number_theory",
+      "question": "An arithmetic sequence starts at 15 and increases by 6 each term (15, 21, 27, ...). What is the sum of the first 15 terms?",
+      "ground_truth": "855",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0097",
+      "category": "allocation",
+      "question": "170 hikers need to cross a river in boats that hold at most 18 hikers each. Using the minimum number of boats needed so everyone crosses at once, how many empty seats will be left across the boats?",
+      "ground_truth": "10",
+      "answer_type": "number",
+      "trap_answer": "8",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0098",
+      "category": "probability_counting",
+      "question": "In a town of 5000 people, 5% have a rare condition. A screening test detects 100% of people who have the condition (true positives), and mistakenly flags 5% of healthy people as positive (false positives). If everyone in the town is tested, how many people in total will receive a positive test result?",
+      "ground_truth": "487",
+      "answer_type": "number",
+      "trap_answer": "250",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0099",
+      "category": "crt_trap",
+      "question": "A mug originally priced at $100 increases in price by 50% in January, and then decreases by 50% from the new price in February. What is the final price in dollars?",
+      "ground_truth": "75",
+      "answer_type": "number",
+      "trap_answer": "100",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0100",
+      "category": "crt_trap",
+      "question": "If it takes 8 identical machines 8 minutes to produce 8 parts working simultaneously, how many minutes would it take 120 of the same machines to produce 120 parts?",
+      "ground_truth": "8",
+      "answer_type": "number",
+      "trap_answer": "120",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0101",
+      "category": "crt_trap",
+      "question": "Elena drives 90 km from Town A to Town B at 30 km/h, and immediately drives back along the same 90 km route at 20 km/h. What is Elena's average speed in km/h for the entire round trip?",
+      "ground_truth": "24",
+      "answer_type": "number",
+      "trap_answer": "25",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0102",
+      "category": "crt_trap",
+      "question": "A helmet and a watch together cost $150. The helmet costs $120 more than the watch. How many dollars does the watch cost?",
+      "ground_truth": "15",
+      "answer_type": "number",
+      "trap_answer": "30",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0103",
+      "category": "multistep_math",
+      "question": "Noah starts the week with 140 boxes in a warehouse. On Monday, 75% of the boxes are shipped out. On Tuesday, 59 new boxes arrive, but 4 boxes are damaged and discarded. If each remaining box is worth $12, what is the total dollar value of the remaining boxes?",
+      "ground_truth": "1080",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0104",
+      "category": "multistep_math",
+      "question": "Liam starts the week with 120 boxes in a warehouse. On Monday, 50% of the boxes are shipped out. On Tuesday, 41 new boxes arrive, but 12 boxes are damaged and discarded. If each remaining box is worth $11, what is the total dollar value of the remaining boxes?",
+      "ground_truth": "979",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0105",
+      "category": "number_theory",
+      "question": "Beacon A flashes every 18 seconds and Beacon B flashes every 14 seconds. If both beacons flash together at time 0, after how many seconds will they next flash together?",
+      "ground_truth": "126",
+      "answer_type": "number",
+      "trap_answer": "252",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0106",
+      "category": "crt_trap",
+      "question": "A helmet originally priced at $400 increases in price by 10% in January, and then decreases by 10% from the new price in February. What is the final price in dollars?",
+      "ground_truth": "396",
+      "answer_type": "number",
+      "trap_answer": "400",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0107",
+      "category": "multistep_math",
+      "question": "Group A has 6 students with an average score of 70. Group B has 4 students with an average score of 90. What is the exact combined average score of all 19 students?",
+      "ground_truth": "78",
+      "answer_type": "number",
+      "trap_answer": "80",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0108",
+      "category": "allocation",
+      "question": "A small workshop pays $408 in fixed monthly rent and $10 in materials per gadget. If each gadget sells for $18, how many gadgets must be sold in a month to exactly break even?",
+      "ground_truth": "51",
+      "answer_type": "number",
+      "trap_answer": "22",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0109",
+      "category": "crt_trap",
+      "question": "Ivan drives 180 km from Town A to Town B at 40 km/h, and immediately drives back along the same 180 km route at 24 km/h. What is Ivan's average speed in km/h for the entire round trip?",
+      "ground_truth": "30",
+      "answer_type": "number",
+      "trap_answer": "32",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0110",
+      "category": "crt_trap",
+      "question": "A watch originally priced at $400 increases in price by 25% in January, and then decreases by 25% from the new price in February. What is the final price in dollars?",
+      "ground_truth": "375",
+      "answer_type": "number",
+      "trap_answer": "400",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0111",
+      "category": "probability_counting",
+      "question": "In a town of 2000 people, 5% have a rare condition. A screening test detects 90% of people who have the condition (true positives), and mistakenly flags 5% of healthy people as positive (false positives). If everyone in the town is tested, how many people in total will receive a positive test result?",
+      "ground_truth": "185",
+      "answer_type": "number",
+      "trap_answer": "90",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0112",
+      "category": "multistep_math",
+      "question": "Group A has 6 students with an average score of 70. Group B has 4 students with an average score of 90. What is the exact combined average score of all 9 students?",
+      "ground_truth": "78",
+      "answer_type": "number",
+      "trap_answer": "80",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0113",
+      "category": "crt_trap",
+      "question": "A jacket and a notebook together cost $56. The jacket costs $50 more than the notebook. How many dollars does the notebook cost?",
+      "ground_truth": "3",
+      "answer_type": "number",
+      "trap_answer": "6",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0114",
+      "category": "crt_trap",
+      "question": "Hana drives 90 km from Town A to Town B at 20 km/h, and immediately drives back along the same 90 km route at 60 km/h. What is Hana's average speed in km/h for the entire round trip?",
+      "ground_truth": "30",
+      "answer_type": "number",
+      "trap_answer": "40",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0115",
+      "category": "multistep_math",
+      "question": "Sara starts the week with 100 boxes in a warehouse. On Monday, 50% of the boxes are shipped out. On Tuesday, 59 new boxes arrive, but 8 boxes are damaged and discarded. If each remaining box is worth $8, what is the total dollar value of the remaining boxes?",
+      "ground_truth": "808",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0116",
+      "category": "crt_trap",
+      "question": "Wendy drives 60 km from Town A to Town B at 45 km/h, and immediately drives back along the same 60 km route at 90 km/h. What is Wendy's average speed in km/h for the entire round trip?",
+      "ground_truth": "60",
+      "answer_type": "number",
+      "trap_answer": "67",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0117",
+      "category": "probability_counting",
+      "question": "At a conference, 10 scientists each shake hands with every other scientist exactly once. How many total handshakes occur?",
+      "ground_truth": "45",
+      "answer_type": "number",
+      "trap_answer": "90",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0118",
+      "category": "logic_deduction",
+      "question": "In a club of 81 members, 38 play chess, 38 play tennis, and 21 play neither chess nor tennis. How many members play BOTH chess and tennis?",
+      "ground_truth": "16",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0119",
+      "category": "allocation",
+      "question": "A small workshop pays $472 in fixed monthly rent and $5 in materials per gadget. If each gadget sells for $13, how many gadgets must be sold in a month to exactly break even?",
+      "ground_truth": "59",
+      "answer_type": "number",
+      "trap_answer": "36",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0120",
+      "category": "number_theory",
+      "question": "Beacon A flashes every 8 seconds and Beacon B flashes every 15 seconds. If both beacons flash together at time 0, after how many seconds will they next flash together?",
+      "ground_truth": "120",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0121",
+      "category": "logic_deduction",
+      "question": "If today is Wednesday, what day of the week will it be exactly 42 days from today?",
+      "ground_truth": "Wednesday",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0122",
+      "category": "logic_deduction",
+      "question": "In a club of 73 members, 42 play chess, 44 play tennis, and 6 play neither chess nor tennis. How many members play BOTH chess and tennis?",
+      "ground_truth": "19",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0123",
+      "category": "multistep_math",
+      "question": "Elena can paint a fence alone in 60 hours, while Noah can paint the same fence alone in 20 hours. Working together at their constant rates, how many hours will it take them to paint the fence?",
+      "ground_truth": "15",
+      "answer_type": "number",
+      "trap_answer": "40",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0124",
+      "category": "crt_trap",
+      "question": "Ivan drives 240 km from Town A to Town B at 36 km/h, and immediately drives back along the same 240 km route at 60 km/h. What is Ivan's average speed in km/h for the entire round trip?",
+      "ground_truth": "45",
+      "answer_type": "number",
+      "trap_answer": "48",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0125",
+      "category": "number_theory",
+      "question": "An arithmetic sequence starts at 9 and increases by 5 each term (9, 14, 19, ...). What is the sum of the first 19 terms?",
+      "ground_truth": "1026",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0126",
+      "category": "logic_deduction",
+      "question": "In a club of 60 members, 31 play chess, 37 play tennis, and 11 play neither chess nor tennis. How many members play BOTH chess and tennis?",
+      "ground_truth": "19",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0127",
+      "category": "number_theory",
+      "question": "Beacon A flashes every 18 seconds and Beacon B flashes every 20 seconds. If both beacons flash together at time 0, after how many seconds will they next flash together?",
+      "ground_truth": "180",
+      "answer_type": "number",
+      "trap_answer": "360",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0128",
+      "category": "multistep_math",
+      "question": "Grace can paint a fence alone in 18 hours, while Liam can paint the same fence alone in 9 hours. Working together at their constant rates, how many hours will it take them to paint the fence?",
+      "ground_truth": "6",
+      "answer_type": "number",
+      "trap_answer": "13",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0129",
+      "category": "number_theory",
+      "question": "An arithmetic sequence starts at 6 and increases by 6 each term (6, 12, 18, ...). What is the sum of the first 19 terms?",
+      "ground_truth": "1140",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0130",
+      "category": "number_theory",
+      "question": "Beacon A flashes every 8 seconds and Beacon B flashes every 18 seconds. If both beacons flash together at time 0, after how many seconds will they next flash together?",
+      "ground_truth": "72",
+      "answer_type": "number",
+      "trap_answer": "144",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0131",
+      "category": "multistep_math",
+      "question": "Wendy starts the week with 140 boxes in a warehouse. On Monday, 75% of the boxes are shipped out. On Tuesday, 60 new boxes arrive, but 11 boxes are damaged and discarded. If each remaining box is worth $10, what is the total dollar value of the remaining boxes?",
+      "ground_truth": "840",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0132",
+      "category": "number_theory",
+      "question": "Beacon A flashes every 12 seconds and Beacon B flashes every 14 seconds. If both beacons flash together at time 0, after how many seconds will they next flash together?",
+      "ground_truth": "84",
+      "answer_type": "number",
+      "trap_answer": "168",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0133",
+      "category": "multistep_math",
+      "question": "Juno starts the week with 200 boxes in a warehouse. On Monday, 75% of the boxes are shipped out. On Tuesday, 38 new boxes arrive, but 11 boxes are damaged and discarded. If each remaining box is worth $11, what is the total dollar value of the remaining boxes?",
+      "ground_truth": "847",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0134",
+      "category": "logic_deduction",
+      "question": "In a club of 92 members, 34 play chess, 35 play tennis, and 37 play neither chess nor tennis. How many members play BOTH chess and tennis?",
+      "ground_truth": "14",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0135",
+      "category": "probability_counting",
+      "question": "In a town of 2000 people, 5% have a rare condition. A screening test detects 80% of people who have the condition (true positives), and mistakenly flags 5% of healthy people as positive (false positives). If everyone in the town is tested, how many people in total will receive a positive test result?",
+      "ground_truth": "175",
+      "answer_type": "number",
+      "trap_answer": "80",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0136",
+      "category": "probability_counting",
+      "question": "In a town of 1000 people, 10% have a rare condition. A screening test detects 100% of people who have the condition (true positives), and mistakenly flags 20% of healthy people as positive (false positives). If everyone in the town is tested, how many people in total will receive a positive test result?",
+      "ground_truth": "280",
+      "answer_type": "number",
+      "trap_answer": "100",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0137",
+      "category": "crt_trap",
+      "question": "Ivan drives 240 km from Town A to Town B at 20 km/h, and immediately drives back along the same 240 km route at 30 km/h. What is Ivan's average speed in km/h for the entire round trip?",
+      "ground_truth": "24",
+      "answer_type": "number",
+      "trap_answer": "25",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0138",
+      "category": "allocation",
+      "question": "80 hikers need to cross a river in boats that hold at most 15 hikers each. Using the minimum number of boats needed so everyone crosses at once, how many empty seats will be left across the boats?",
+      "ground_truth": "10",
+      "answer_type": "number",
+      "trap_answer": "5",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0139",
+      "category": "crt_trap",
+      "question": "A mug originally priced at $250 increases in price by 20% in January, and then decreases by 20% from the new price in February. What is the final price in dollars?",
+      "ground_truth": "240",
+      "answer_type": "number",
+      "trap_answer": "250",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0140",
+      "category": "crt_trap",
+      "question": "A speaker and a backpack together cost $34. The speaker costs $20 more than the backpack. How many dollars does the backpack cost?",
+      "ground_truth": "7",
+      "answer_type": "number",
+      "trap_answer": "14",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0141",
+      "category": "allocation",
+      "question": "87 hikers need to cross a river in boats that hold at most 36 hikers each. Using the minimum number of boats needed so everyone crosses at once, how many empty seats will be left across the boats?",
+      "ground_truth": "21",
+      "answer_type": "number",
+      "trap_answer": "15",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0142",
+      "category": "number_theory",
+      "question": "An arithmetic sequence starts at 3 and increases by 2 each term (3, 5, 7, ...). What is the sum of the first 17 terms?",
+      "ground_truth": "323",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0143",
+      "category": "crt_trap",
+      "question": "A watch originally priced at $400 increases in price by 30% in January, and then decreases by 30% from the new price in February. What is the final price in dollars?",
+      "ground_truth": "364",
+      "answer_type": "number",
+      "trap_answer": "400",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0144",
+      "category": "crt_trap",
+      "question": "Priya drives 60 km from Town A to Town B at 60 km/h, and immediately drives back along the same 60 km route at 20 km/h. What is Priya's average speed in km/h for the entire round trip?",
+      "ground_truth": "30",
+      "answer_type": "number",
+      "trap_answer": "40",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0145",
+      "category": "number_theory",
+      "question": "An arithmetic sequence starts at 9 and increases by 2 each term (9, 11, 13, ...). What is the sum of the first 17 terms?",
+      "ground_truth": "425",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0146",
+      "category": "logic_deduction",
+      "question": "Five runners (Clara, Elena, Hana, Juno, Sara) finished a race with no ties.\nSara did not finish first, and Hana finished last. Juno finished immediately behind Sara. Clara finished ahead of Hana, and behind Juno. Elena finished ahead of Sara.\nWho finished second?",
+      "ground_truth": "Sara",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0147",
+      "category": "allocation",
+      "question": "70 hikers need to cross a river in boats that hold at most 30 hikers each. Using the minimum number of boats needed so everyone crosses at once, how many empty seats will be left across the boats?",
+      "ground_truth": "20",
+      "answer_type": "number",
+      "trap_answer": "10",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0148",
+      "category": "allocation",
+      "question": "A small workshop pays $280 in fixed monthly rent and $7 in materials per gadget. If each gadget sells for $17, how many gadgets must be sold in a month to exactly break even?",
+      "ground_truth": "28",
+      "answer_type": "number",
+      "trap_answer": "16",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0149",
+      "category": "crt_trap",
+      "question": "A kettle originally priced at $100 increases in price by 20% in January, and then decreases by 20% from the new price in February. What is the final price in dollars?",
+      "ground_truth": "96",
+      "answer_type": "number",
+      "trap_answer": "100",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0150",
+      "category": "crt_trap",
+      "question": "Noah drives 180 km from Town A to Town B at 60 km/h, and immediately drives back along the same 180 km route at 30 km/h. What is Noah's average speed in km/h for the entire round trip?",
+      "ground_truth": "40",
+      "answer_type": "number",
+      "trap_answer": "45",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0151",
+      "category": "probability_counting",
+      "question": "In a town of 2000 people, 2% have a rare condition. A screening test detects 80% of people who have the condition (true positives), and mistakenly flags 10% of healthy people as positive (false positives). If everyone in the town is tested, how many people in total will receive a positive test result?",
+      "ground_truth": "228",
+      "answer_type": "number",
+      "trap_answer": "32",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0152",
+      "category": "probability_counting",
+      "question": "In a town of 1000 people, 10% have a rare condition. A screening test detects 80% of people who have the condition (true positives), and mistakenly flags 10% of healthy people as positive (false positives). If everyone in the town is tested, how many people in total will receive a positive test result?",
+      "ground_truth": "170",
+      "answer_type": "number",
+      "trap_answer": "80",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0153",
+      "category": "number_theory",
+      "question": "Beacon A flashes every 15 seconds and Beacon B flashes every 10 seconds. If both beacons flash together at time 0, after how many seconds will they next flash together?",
+      "ground_truth": "30",
+      "answer_type": "number",
+      "trap_answer": "150",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0154",
+      "category": "logic_deduction",
+      "question": "If today is Tuesday, what day of the week will it be exactly 93 days from today?",
+      "ground_truth": "Thursday",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0155",
+      "category": "number_theory",
+      "question": "Beacon A flashes every 6 seconds and Beacon B flashes every 12 seconds. If both beacons flash together at time 0, after how many seconds will they next flash together?",
+      "ground_truth": "12",
+      "answer_type": "number",
+      "trap_answer": "72",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0156",
+      "category": "number_theory",
+      "question": "An arithmetic sequence starts at 9 and increases by 2 each term (9, 11, 13, ...). What is the sum of the first 15 terms?",
+      "ground_truth": "345",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0157",
+      "category": "probability_counting",
+      "question": "In a town of 2000 people, 10% have a rare condition. A screening test detects 100% of people who have the condition (true positives), and mistakenly flags 10% of healthy people as positive (false positives). If everyone in the town is tested, how many people in total will receive a positive test result?",
+      "ground_truth": "380",
+      "answer_type": "number",
+      "trap_answer": "200",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0158",
+      "category": "multistep_math",
+      "question": "Group A has 6 students with an average score of 70. Group B has 4 students with an average score of 90. What is the exact combined average score of all 13 students?",
+      "ground_truth": "78",
+      "answer_type": "number",
+      "trap_answer": "80",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0159",
+      "category": "crt_trap",
+      "question": "If it takes 4 identical machines 6 minutes to produce 4 parts working simultaneously, how many minutes would it take 80 of the same machines to produce 240 parts?",
+      "ground_truth": "18",
+      "answer_type": "number",
+      "trap_answer": "240",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0160",
+      "category": "logic_deduction",
+      "question": "Five runners (Ben, Farid, Ivan, Sara, Victor) finished a race with no ties.\nVictor finished ahead of Ivan. Sara finished immediately behind Ivan. Ben finished ahead of Farid, and behind Sara. Ivan did not finish first, and Farid finished last.\nWho finished third?",
+      "ground_truth": "Sara",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0161",
+      "category": "crt_trap",
+      "question": "Priya drives 60 km from Town A to Town B at 90 km/h, and immediately drives back along the same 60 km route at 45 km/h. What is Priya's average speed in km/h for the entire round trip?",
+      "ground_truth": "60",
+      "answer_type": "number",
+      "trap_answer": "67",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0162",
+      "category": "multistep_math",
+      "question": "David can paint a fence alone in 48 hours, while Farid can paint the same fence alone in 16 hours. Working together at their constant rates, how many hours will it take them to paint the fence?",
+      "ground_truth": "12",
+      "answer_type": "number",
+      "trap_answer": "32",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0163",
+      "category": "crt_trap",
+      "question": "A lamp and a watch together cost $94. The lamp costs $80 more than the watch. How many dollars does the watch cost?",
+      "ground_truth": "7",
+      "answer_type": "number",
+      "trap_answer": "14",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0164",
+      "category": "crt_trap",
+      "question": "An algae patch in a pond doubles in area every single day. If it takes 39 days to cover the entire surface, on which day did it cover one-eighth of the surface?",
+      "ground_truth": "36",
+      "answer_type": "number",
+      "trap_answer": "4",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0165",
+      "category": "probability_counting",
+      "question": "In a town of 2000 people, 2% have a rare condition. A screening test detects 80% of people who have the condition (true positives), and mistakenly flags 20% of healthy people as positive (false positives). If everyone in the town is tested, how many people in total will receive a positive test result?",
+      "ground_truth": "424",
+      "answer_type": "number",
+      "trap_answer": "32",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0166",
+      "category": "multistep_math",
+      "question": "Grace can paint a fence alone in 12 hours, while Ivan can paint the same fence alone in 4 hours. Working together at their constant rates, how many hours will it take them to paint the fence?",
+      "ground_truth": "3",
+      "answer_type": "number",
+      "trap_answer": "8",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0167",
+      "category": "logic_deduction",
+      "question": "In a club of 73 members, 45 play chess, 33 play tennis, and 15 play neither chess nor tennis. How many members play BOTH chess and tennis?",
+      "ground_truth": "20",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0168",
+      "category": "crt_trap",
+      "question": "A jacket and a bottle together cost $52. The jacket costs $40 more than the bottle. How many dollars does the bottle cost?",
+      "ground_truth": "6",
+      "answer_type": "number",
+      "trap_answer": "12",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0169",
+      "category": "crt_trap",
+      "question": "A helmet originally priced at $100 increases in price by 40% in January, and then decreases by 40% from the new price in February. What is the final price in dollars?",
+      "ground_truth": "84",
+      "answer_type": "number",
+      "trap_answer": "100",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0170",
+      "category": "crt_trap",
+      "question": "An algae patch in a pond doubles in area every single day. If it takes 21 days to cover the entire surface, on which day did it cover one-quarter of the surface?",
+      "ground_truth": "19",
+      "answer_type": "number",
+      "trap_answer": "5",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0171",
+      "category": "logic_deduction",
+      "question": "Five runners (Ivan, Juno, Priya, Quinn, Wendy) finished a race with no ties.\nPriya finished ahead of Wendy. Quinn finished ahead of Ivan, and behind Juno. Juno finished immediately behind Wendy. Wendy did not finish first, and Ivan finished last.\nWho finished second?",
+      "ground_truth": "Wendy",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0172",
+      "category": "multistep_math",
+      "question": "Maya starts the week with 100 boxes in a warehouse. On Monday, 75% of the boxes are shipped out. On Tuesday, 47 new boxes arrive, but 15 boxes are damaged and discarded. If each remaining box is worth $5, what is the total dollar value of the remaining boxes?",
+      "ground_truth": "285",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0173",
+      "category": "number_theory",
+      "question": "An arithmetic sequence starts at 14 and increases by 5 each term (14, 19, 24, ...). What is the sum of the first 13 terms?",
+      "ground_truth": "572",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0174",
+      "category": "allocation",
+      "question": "55 hikers need to cross a river in boats that hold at most 18 hikers each. Using the minimum number of boats needed so everyone crosses at once, how many empty seats will be left across the boats?",
+      "ground_truth": "17",
+      "answer_type": "number",
+      "trap_answer": "1",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0175",
+      "category": "probability_counting",
+      "question": "In a town of 1000 people, 5% have a rare condition. A screening test detects 100% of people who have the condition (true positives), and mistakenly flags 10% of healthy people as positive (false positives). If everyone in the town is tested, how many people in total will receive a positive test result?",
+      "ground_truth": "145",
+      "answer_type": "number",
+      "trap_answer": "50",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0176",
+      "category": "allocation",
+      "question": "A small workshop pays $174 in fixed monthly rent and $13 in materials per gadget. If each gadget sells for $19, how many gadgets must be sold in a month to exactly break even?",
+      "ground_truth": "29",
+      "answer_type": "number",
+      "trap_answer": "9",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0177",
+      "category": "number_theory",
+      "question": "An arithmetic sequence starts at 2 and increases by 4 each term (2, 6, 10, ...). What is the sum of the first 19 terms?",
+      "ground_truth": "722",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0178",
+      "category": "multistep_math",
+      "question": "Elena can paint a fence alone in 96 hours, while Priya can paint the same fence alone in 32 hours. Working together at their constant rates, how many hours will it take them to paint the fence?",
+      "ground_truth": "24",
+      "answer_type": "number",
+      "trap_answer": "64",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0179",
+      "category": "allocation",
+      "question": "A small workshop pays $288 in fixed monthly rent and $12 in materials per gadget. If each gadget sells for $20, how many gadgets must be sold in a month to exactly break even?",
+      "ground_truth": "36",
+      "answer_type": "number",
+      "trap_answer": "14",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0180",
+      "category": "number_theory",
+      "question": "An arithmetic sequence starts at 3 and increases by 6 each term (3, 9, 15, ...). What is the sum of the first 15 terms?",
+      "ground_truth": "675",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0181",
+      "category": "crt_trap",
+      "question": "A backpack and a helmet together cost $90. The backpack costs $40 more than the helmet. How many dollars does the helmet cost?",
+      "ground_truth": "25",
+      "answer_type": "number",
+      "trap_answer": "50",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0182",
+      "category": "crt_trap",
+      "question": "An duckweed mat on a lake doubles in area every single day. If it takes 30 days to cover the entire surface, on which day did it cover one-quarter of the surface?",
+      "ground_truth": "28",
+      "answer_type": "number",
+      "trap_answer": "7",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0183",
+      "category": "probability_counting",
+      "question": "In a town of 5000 people, 10% have a rare condition. A screening test detects 90% of people who have the condition (true positives), and mistakenly flags 10% of healthy people as positive (false positives). If everyone in the town is tested, how many people in total will receive a positive test result?",
+      "ground_truth": "900",
+      "answer_type": "number",
+      "trap_answer": "450",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0184",
+      "category": "logic_deduction",
+      "question": "In a club of 79 members, 18 play chess, 23 play tennis, and 44 play neither chess nor tennis. How many members play BOTH chess and tennis?",
+      "ground_truth": "6",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0185",
+      "category": "logic_deduction",
+      "question": "In a club of 59 members, 29 play chess, 40 play tennis, and 7 play neither chess nor tennis. How many members play BOTH chess and tennis?",
+      "ground_truth": "17",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0186",
+      "category": "allocation",
+      "question": "A small workshop pays $236 in fixed monthly rent and $11 in materials per gadget. If each gadget sells for $15, how many gadgets must be sold in a month to exactly break even?",
+      "ground_truth": "59",
+      "answer_type": "number",
+      "trap_answer": "15",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0187",
+      "category": "crt_trap",
+      "question": "A watch originally priced at $100 increases in price by 10% in January, and then decreases by 10% from the new price in February. What is the final price in dollars?",
+      "ground_truth": "99",
+      "answer_type": "number",
+      "trap_answer": "100",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0188",
+      "category": "number_theory",
+      "question": "An arithmetic sequence starts at 7 and increases by 4 each term (7, 11, 15, ...). What is the sum of the first 14 terms?",
+      "ground_truth": "462",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0189",
+      "category": "crt_trap",
+      "question": "Victor drives 90 km from Town A to Town B at 60 km/h, and immediately drives back along the same 90 km route at 36 km/h. What is Victor's average speed in km/h for the entire round trip?",
+      "ground_truth": "45",
+      "answer_type": "number",
+      "trap_answer": "48",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0190",
+      "category": "crt_trap",
+      "question": "Maya drives 240 km from Town A to Town B at 30 km/h, and immediately drives back along the same 240 km route at 60 km/h. What is Maya's average speed in km/h for the entire round trip?",
+      "ground_truth": "40",
+      "answer_type": "number",
+      "trap_answer": "45",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0191",
+      "category": "logic_deduction",
+      "question": "In a club of 61 members, 26 play chess, 40 play tennis, and 11 play neither chess nor tennis. How many members play BOTH chess and tennis?",
+      "ground_truth": "16",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0192",
+      "category": "allocation",
+      "question": "A small workshop pays $222 in fixed monthly rent and $5 in materials per gadget. If each gadget sells for $11, how many gadgets must be sold in a month to exactly break even?",
+      "ground_truth": "37",
+      "answer_type": "number",
+      "trap_answer": "20",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0193",
+      "category": "allocation",
+      "question": "163 hikers need to cross a river in boats that hold at most 36 hikers each. Using the minimum number of boats needed so everyone crosses at once, how many empty seats will be left across the boats?",
+      "ground_truth": "17",
+      "answer_type": "number",
+      "trap_answer": "19",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0194",
+      "category": "crt_trap",
+      "question": "If it takes 7 identical machines 6 minutes to produce 7 parts working simultaneously, how many minutes would it take 84 of the same machines to produce 168 parts?",
+      "ground_truth": "12",
+      "answer_type": "number",
+      "trap_answer": "168",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0195",
+      "category": "crt_trap",
+      "question": "An moss layer on a wall doubles in area every single day. If it takes 38 days to cover the entire surface, on which day did it cover one-eighth of the surface?",
+      "ground_truth": "35",
+      "answer_type": "number",
+      "trap_answer": "4",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0196",
+      "category": "logic_deduction",
+      "question": "If today is Wednesday, what day of the week will it be exactly 30 days from today?",
+      "ground_truth": "Friday",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0197",
+      "category": "allocation",
+      "question": "125 hikers need to cross a river in boats that hold at most 12 hikers each. Using the minimum number of boats needed so everyone crosses at once, how many empty seats will be left across the boats?",
+      "ground_truth": "7",
+      "answer_type": "number",
+      "trap_answer": "5",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0198",
+      "category": "logic_deduction",
+      "question": "If today is Sunday, what day of the week will it be exactly 37 days from today?",
+      "ground_truth": "Tuesday",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0199",
+      "category": "allocation",
+      "question": "128 hikers need to cross a river in boats that hold at most 15 hikers each. Using the minimum number of boats needed so everyone crosses at once, how many empty seats will be left across the boats?",
+      "ground_truth": "7",
+      "answer_type": "number",
+      "trap_answer": "8",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0200",
+      "category": "logic_deduction",
+      "question": "In a club of 59 members, 32 play chess, 34 play tennis, and 9 play neither chess nor tennis. How many members play BOTH chess and tennis?",
+      "ground_truth": "16",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0201",
+      "category": "probability_counting",
+      "question": "At a conference, 16 scientists each shake hands with every other scientist exactly once. How many total handshakes occur?",
+      "ground_truth": "120",
+      "answer_type": "number",
+      "trap_answer": "240",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0202",
+      "category": "allocation",
+      "question": "A small workshop pays $102 in fixed monthly rent and $8 in materials per gadget. If each gadget sells for $14, how many gadgets must be sold in a month to exactly break even?",
+      "ground_truth": "17",
+      "answer_type": "number",
+      "trap_answer": "7",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0203",
+      "category": "logic_deduction",
+      "question": "If today is Tuesday, what day of the week will it be exactly 48 days from today?",
+      "ground_truth": "Monday",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0204",
+      "category": "allocation",
+      "question": "161 hikers need to cross a river in boats that hold at most 15 hikers each. Using the minimum number of boats needed so everyone crosses at once, how many empty seats will be left across the boats?",
+      "ground_truth": "4",
+      "answer_type": "number",
+      "trap_answer": "11",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0205",
+      "category": "crt_trap",
+      "question": "Liam drives 240 km from Town A to Town B at 12 km/h, and immediately drives back along the same 240 km route at 36 km/h. What is Liam's average speed in km/h for the entire round trip?",
+      "ground_truth": "18",
+      "answer_type": "number",
+      "trap_answer": "24",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0206",
+      "category": "logic_deduction",
+      "question": "In a club of 55 members, 35 play chess, 29 play tennis, and 1 play neither chess nor tennis. How many members play BOTH chess and tennis?",
+      "ground_truth": "10",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0207",
+      "category": "probability_counting",
+      "question": "In a town of 1000 people, 5% have a rare condition. A screening test detects 80% of people who have the condition (true positives), and mistakenly flags 5% of healthy people as positive (false positives). If everyone in the town is tested, how many people in total will receive a positive test result?",
+      "ground_truth": "87",
+      "answer_type": "number",
+      "trap_answer": "40",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0208",
+      "category": "allocation",
+      "question": "78 hikers need to cross a river in boats that hold at most 24 hikers each. Using the minimum number of boats needed so everyone crosses at once, how many empty seats will be left across the boats?",
+      "ground_truth": "18",
+      "answer_type": "number",
+      "trap_answer": "6",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0209",
+      "category": "crt_trap",
+      "question": "A speaker and a lamp together cost $104. The speaker costs $80 more than the lamp. How many dollars does the lamp cost?",
+      "ground_truth": "12",
+      "answer_type": "number",
+      "trap_answer": "24",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0210",
+      "category": "crt_trap",
+      "question": "An algae patch in a pond doubles in area every single day. If it takes 28 days to cover the entire surface, on which day did it cover one-quarter of the surface?",
+      "ground_truth": "26",
+      "answer_type": "number",
+      "trap_answer": "7",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0211",
+      "category": "logic_deduction",
+      "question": "If today is Wednesday, what day of the week will it be exactly 81 days from today?",
+      "ground_truth": "Sunday",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0212",
+      "category": "logic_deduction",
+      "question": "If today is Sunday, what day of the week will it be exactly 143 days from today?",
+      "ground_truth": "Wednesday",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0213",
+      "category": "allocation",
+      "question": "159 hikers need to cross a river in boats that hold at most 12 hikers each. Using the minimum number of boats needed so everyone crosses at once, how many empty seats will be left across the boats?",
+      "ground_truth": "9",
+      "answer_type": "number",
+      "trap_answer": "3",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0214",
+      "category": "crt_trap",
+      "question": "An duckweed mat on a lake doubles in area every single day. If it takes 48 days to cover the entire surface, on which day did it cover half of the surface?",
+      "ground_truth": "47",
+      "answer_type": "number",
+      "trap_answer": "24",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0215",
+      "category": "probability_counting",
+      "question": "At a conference, 12 scientists each shake hands with every other scientist exactly once. How many total handshakes occur?",
+      "ground_truth": "66",
+      "answer_type": "number",
+      "trap_answer": "132",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0216",
+      "category": "number_theory",
+      "question": "An arithmetic sequence starts at 6 and increases by 2 each term (6, 8, 10, ...). What is the sum of the first 19 terms?",
+      "ground_truth": "456",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0217",
+      "category": "multistep_math",
+      "question": "David can paint a fence alone in 18 hours, while Victor can paint the same fence alone in 9 hours. Working together at their constant rates, how many hours will it take them to paint the fence?",
+      "ground_truth": "6",
+      "answer_type": "number",
+      "trap_answer": "13",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0218",
+      "category": "multistep_math",
+      "question": "Group A has 6 students with an average score of 70. Group B has 4 students with an average score of 90. What is the exact combined average score of all 10 students?",
+      "ground_truth": "78",
+      "answer_type": "number",
+      "trap_answer": "80",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0219",
+      "category": "allocation",
+      "question": "78 hikers need to cross a river in boats that hold at most 36 hikers each. Using the minimum number of boats needed so everyone crosses at once, how many empty seats will be left across the boats?",
+      "ground_truth": "30",
+      "answer_type": "number",
+      "trap_answer": "6",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0220",
+      "category": "crt_trap",
+      "question": "If it takes 3 identical machines 3 minutes to produce 3 parts working simultaneously, how many minutes would it take 30 of the same machines to produce 30 parts?",
+      "ground_truth": "3",
+      "answer_type": "number",
+      "trap_answer": "30",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0221",
+      "category": "logic_deduction",
+      "question": "Five runners (Alice, Elena, Ivan, Kiran, Tariq) finished a race with no ties.\nAlice finished ahead of Ivan, and behind Tariq. Elena did not finish first, and Ivan finished last. Kiran finished ahead of Elena. Tariq finished immediately behind Elena.\nWho finished second?",
+      "ground_truth": "Elena",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0222",
+      "category": "crt_trap",
+      "question": "An algae patch in a pond doubles in area every single day. If it takes 15 days to cover the entire surface, on which day did it cover half of the surface?",
+      "ground_truth": "14",
+      "answer_type": "number",
+      "trap_answer": "7",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0223",
+      "category": "multistep_math",
+      "question": "Sara starts the week with 120 boxes in a warehouse. On Monday, 25% of the boxes are shipped out. On Tuesday, 26 new boxes arrive, but 8 boxes are damaged and discarded. If each remaining box is worth $3, what is the total dollar value of the remaining boxes?",
+      "ground_truth": "324",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0224",
+      "category": "crt_trap",
+      "question": "An algae patch in a pond doubles in area every single day. If it takes 40 days to cover the entire surface, on which day did it cover one-eighth of the surface?",
+      "ground_truth": "37",
+      "answer_type": "number",
+      "trap_answer": "5",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0225",
+      "category": "probability_counting",
+      "question": "In a town of 2000 people, 5% have a rare condition. A screening test detects 100% of people who have the condition (true positives), and mistakenly flags 20% of healthy people as positive (false positives). If everyone in the town is tested, how many people in total will receive a positive test result?",
+      "ground_truth": "480",
+      "answer_type": "number",
+      "trap_answer": "100",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0226",
+      "category": "crt_trap",
+      "question": "An algae patch in a pond doubles in area every single day. If it takes 46 days to cover the entire surface, on which day did it cover half of the surface?",
+      "ground_truth": "45",
+      "answer_type": "number",
+      "trap_answer": "23",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0227",
+      "category": "probability_counting",
+      "question": "In a town of 2000 people, 10% have a rare condition. A screening test detects 80% of people who have the condition (true positives), and mistakenly flags 5% of healthy people as positive (false positives). If everyone in the town is tested, how many people in total will receive a positive test result?",
+      "ground_truth": "250",
+      "answer_type": "number",
+      "trap_answer": "160",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0228",
+      "category": "allocation",
+      "question": "164 hikers need to cross a river in boats that hold at most 36 hikers each. Using the minimum number of boats needed so everyone crosses at once, how many empty seats will be left across the boats?",
+      "ground_truth": "16",
+      "answer_type": "number",
+      "trap_answer": "20",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0229",
+      "category": "crt_trap",
+      "question": "An algae patch in a pond doubles in area every single day. If it takes 42 days to cover the entire surface, on which day did it cover half of the surface?",
+      "ground_truth": "41",
+      "answer_type": "number",
+      "trap_answer": "21",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0230",
+      "category": "crt_trap",
+      "question": "A backpack originally priced at $200 increases in price by 10% in January, and then decreases by 10% from the new price in February. What is the final price in dollars?",
+      "ground_truth": "198",
+      "answer_type": "number",
+      "trap_answer": "200",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0231",
+      "category": "crt_trap",
+      "question": "A speaker originally priced at $800 increases in price by 40% in January, and then decreases by 40% from the new price in February. What is the final price in dollars?",
+      "ground_truth": "672",
+      "answer_type": "number",
+      "trap_answer": "800",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0232",
+      "category": "logic_deduction",
+      "question": "In a club of 51 members, 31 play chess, 34 play tennis, and 4 play neither chess nor tennis. How many members play BOTH chess and tennis?",
+      "ground_truth": "18",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0233",
+      "category": "multistep_math",
+      "question": "Noah starts the week with 120 boxes in a warehouse. On Monday, 50% of the boxes are shipped out. On Tuesday, 40 new boxes arrive, but 10 boxes are damaged and discarded. If each remaining box is worth $4, what is the total dollar value of the remaining boxes?",
+      "ground_truth": "360",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0234",
+      "category": "crt_trap",
+      "question": "A mug originally priced at $200 increases in price by 20% in January, and then decreases by 20% from the new price in February. What is the final price in dollars?",
+      "ground_truth": "192",
+      "answer_type": "number",
+      "trap_answer": "200",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0235",
+      "category": "multistep_math",
+      "question": "Victor starts the week with 140 boxes in a warehouse. On Monday, 25% of the boxes are shipped out. On Tuesday, 20 new boxes arrive, but 17 boxes are damaged and discarded. If each remaining box is worth $4, what is the total dollar value of the remaining boxes?",
+      "ground_truth": "432",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0236",
+      "category": "crt_trap",
+      "question": "An moss layer on a wall doubles in area every single day. If it takes 20 days to cover the entire surface, on which day did it cover one-eighth of the surface?",
+      "ground_truth": "17",
+      "answer_type": "number",
+      "trap_answer": "2",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0237",
+      "category": "number_theory",
+      "question": "Beacon A flashes every 14 seconds and Beacon B flashes every 10 seconds. If both beacons flash together at time 0, after how many seconds will they next flash together?",
+      "ground_truth": "70",
+      "answer_type": "number",
+      "trap_answer": "140",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0238",
+      "category": "logic_deduction",
+      "question": "In a club of 51 members, 31 play chess, 29 play tennis, and 6 play neither chess nor tennis. How many members play BOTH chess and tennis?",
+      "ground_truth": "15",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0239",
+      "category": "probability_counting",
+      "question": "In a league with 7 teams, every team plays every other team twice (once at home and once away). How many total games are played in the league?",
+      "ground_truth": "42",
+      "answer_type": "number",
+      "trap_answer": "21",
+      "tolerance": 0.01
+    }
+  ],
+  "eval": [
+    {
+      "task_id": "task_0240",
+      "category": "number_theory",
+      "question": "An arithmetic sequence starts at 3 and increases by 4 each term (3, 7, 11, ...). What is the sum of the first 17 terms?",
+      "ground_truth": "595",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0241",
+      "category": "crt_trap",
+      "question": "If it takes 9 identical machines 3 minutes to produce 9 parts working simultaneously, how many minutes would it take 135 of the same machines to produce 405 parts?",
+      "ground_truth": "9",
+      "answer_type": "number",
+      "trap_answer": "405",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0242",
+      "category": "number_theory",
+      "question": "An arithmetic sequence starts at 2 and increases by 3 each term (2, 5, 8, ...). What is the sum of the first 12 terms?",
+      "ground_truth": "222",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0243",
+      "category": "number_theory",
+      "question": "An arithmetic sequence starts at 3 and increases by 3 each term (3, 6, 9, ...). What is the sum of the first 19 terms?",
+      "ground_truth": "570",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0244",
+      "category": "logic_deduction",
+      "question": "Five runners (Clara, Grace, Maya, Quinn, Zara) finished a race with no ties.\nClara finished ahead of Zara. Grace finished ahead of Maya, and behind Quinn. Quinn finished immediately behind Zara. Zara did not finish first, and Maya finished last.\nWho finished second?",
+      "ground_truth": "Zara",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0245",
+      "category": "multistep_math",
+      "question": "Group A has 6 students with an average score of 70. Group B has 4 students with an average score of 90. What is the exact combined average score of all 18 students?",
+      "ground_truth": "78",
+      "answer_type": "number",
+      "trap_answer": "80",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0246",
+      "category": "number_theory",
+      "question": "Beacon A flashes every 9 seconds and Beacon B flashes every 8 seconds. If both beacons flash together at time 0, after how many seconds will they next flash together?",
+      "ground_truth": "72",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0247",
+      "category": "probability_counting",
+      "question": "In a town of 2000 people, 10% have a rare condition. A screening test detects 90% of people who have the condition (true positives), and mistakenly flags 10% of healthy people as positive (false positives). If everyone in the town is tested, how many people in total will receive a positive test result?",
+      "ground_truth": "360",
+      "answer_type": "number",
+      "trap_answer": "180",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0248",
+      "category": "logic_deduction",
+      "question": "In a club of 62 members, 22 play chess, 30 play tennis, and 19 play neither chess nor tennis. How many members play BOTH chess and tennis?",
+      "ground_truth": "9",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0249",
+      "category": "multistep_math",
+      "question": "Priya can paint a fence alone in 96 hours, while Quinn can paint the same fence alone in 32 hours. Working together at their constant rates, how many hours will it take them to paint the fence?",
+      "ground_truth": "24",
+      "answer_type": "number",
+      "trap_answer": "64",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0250",
+      "category": "probability_counting",
+      "question": "In a league with 9 teams, every team plays every other team twice (once at home and once away). How many total games are played in the league?",
+      "ground_truth": "72",
+      "answer_type": "number",
+      "trap_answer": "36",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0251",
+      "category": "allocation",
+      "question": "A small workshop pays $136 in fixed monthly rent and $4 in materials per gadget. If each gadget sells for $8, how many gadgets must be sold in a month to exactly break even?",
+      "ground_truth": "34",
+      "answer_type": "number",
+      "trap_answer": "17",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0252",
+      "category": "allocation",
+      "question": "A small workshop pays $175 in fixed monthly rent and $8 in materials per gadget. If each gadget sells for $13, how many gadgets must be sold in a month to exactly break even?",
+      "ground_truth": "35",
+      "answer_type": "number",
+      "trap_answer": "13",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0253",
+      "category": "crt_trap",
+      "question": "An duckweed mat on a lake doubles in area every single day. If it takes 45 days to cover the entire surface, on which day did it cover one-eighth of the surface?",
+      "ground_truth": "42",
+      "answer_type": "number",
+      "trap_answer": "5",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0254",
+      "category": "crt_trap",
+      "question": "Hana drives 240 km from Town A to Town B at 40 km/h, and immediately drives back along the same 240 km route at 120 km/h. What is Hana's average speed in km/h for the entire round trip?",
+      "ground_truth": "60",
+      "answer_type": "number",
+      "trap_answer": "80",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0255",
+      "category": "logic_deduction",
+      "question": "If today is Sunday, what day of the week will it be exactly 115 days from today?",
+      "ground_truth": "Wednesday",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0256",
+      "category": "crt_trap",
+      "question": "A compass and a chair together cost $106. The compass costs $100 more than the chair. How many dollars does the chair cost?",
+      "ground_truth": "3",
+      "answer_type": "number",
+      "trap_answer": "6",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0257",
+      "category": "crt_trap",
+      "question": "A lamp and a watch together cost $136. The lamp costs $100 more than the watch. How many dollars does the watch cost?",
+      "ground_truth": "18",
+      "answer_type": "number",
+      "trap_answer": "36",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0258",
+      "category": "logic_deduction",
+      "question": "If today is Saturday, what day of the week will it be exactly 131 days from today?",
+      "ground_truth": "Thursday",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0259",
+      "category": "crt_trap",
+      "question": "A watch originally priced at $400 increases in price by 10% in January, and then decreases by 10% from the new price in February. What is the final price in dollars?",
+      "ground_truth": "396",
+      "answer_type": "number",
+      "trap_answer": "400",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0260",
+      "category": "crt_trap",
+      "question": "Wendy drives 120 km from Town A to Town B at 90 km/h, and immediately drives back along the same 120 km route at 45 km/h. What is Wendy's average speed in km/h for the entire round trip?",
+      "ground_truth": "60",
+      "answer_type": "number",
+      "trap_answer": "67",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0261",
+      "category": "crt_trap",
+      "question": "An duckweed mat on a lake doubles in area every single day. If it takes 20 days to cover the entire surface, on which day did it cover half of the surface?",
+      "ground_truth": "19",
+      "answer_type": "number",
+      "trap_answer": "10",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0262",
+      "category": "logic_deduction",
+      "question": "If today is Monday, what day of the week will it be exactly 126 days from today?",
+      "ground_truth": "Monday",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0263",
+      "category": "number_theory",
+      "question": "An arithmetic sequence starts at 5 and increases by 4 each term (5, 9, 13, ...). What is the sum of the first 20 terms?",
+      "ground_truth": "860",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0264",
+      "category": "crt_trap",
+      "question": "Quinn drives 240 km from Town A to Town B at 36 km/h, and immediately drives back along the same 240 km route at 60 km/h. What is Quinn's average speed in km/h for the entire round trip?",
+      "ground_truth": "45",
+      "answer_type": "number",
+      "trap_answer": "48",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0265",
+      "category": "crt_trap",
+      "question": "Zara drives 90 km from Town A to Town B at 36 km/h, and immediately drives back along the same 90 km route at 12 km/h. What is Zara's average speed in km/h for the entire round trip?",
+      "ground_truth": "18",
+      "answer_type": "number",
+      "trap_answer": "24",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0266",
+      "category": "crt_trap",
+      "question": "If it takes 5 identical machines 7 minutes to produce 5 parts working simultaneously, how many minutes would it take 40 of the same machines to produce 40 parts?",
+      "ground_truth": "7",
+      "answer_type": "number",
+      "trap_answer": "40",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0267",
+      "category": "logic_deduction",
+      "question": "If today is Monday, what day of the week will it be exactly 70 days from today?",
+      "ground_truth": "Monday",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0268",
+      "category": "allocation",
+      "question": "173 hikers need to cross a river in boats that hold at most 30 hikers each. Using the minimum number of boats needed so everyone crosses at once, how many empty seats will be left across the boats?",
+      "ground_truth": "7",
+      "answer_type": "number",
+      "trap_answer": "23",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0269",
+      "category": "probability_counting",
+      "question": "In a town of 5000 people, 10% have a rare condition. A screening test detects 100% of people who have the condition (true positives), and mistakenly flags 20% of healthy people as positive (false positives). If everyone in the town is tested, how many people in total will receive a positive test result?",
+      "ground_truth": "1400",
+      "answer_type": "number",
+      "trap_answer": "500",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0270",
+      "category": "allocation",
+      "question": "136 hikers need to cross a river in boats that hold at most 15 hikers each. Using the minimum number of boats needed so everyone crosses at once, how many empty seats will be left across the boats?",
+      "ground_truth": "14",
+      "answer_type": "number",
+      "trap_answer": "1",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0271",
+      "category": "multistep_math",
+      "question": "Ivan can paint a fence alone in 24 hours, while Sara can paint the same fence alone in 12 hours. Working together at their constant rates, how many hours will it take them to paint the fence?",
+      "ground_truth": "8",
+      "answer_type": "number",
+      "trap_answer": "18",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0272",
+      "category": "crt_trap",
+      "question": "A speaker and a lamp together cost $134. The speaker costs $120 more than the lamp. How many dollars does the lamp cost?",
+      "ground_truth": "7",
+      "answer_type": "number",
+      "trap_answer": "14",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0273",
+      "category": "multistep_math",
+      "question": "Liam starts the week with 240 boxes in a warehouse. On Monday, 50% of the boxes are shipped out. On Tuesday, 19 new boxes arrive, but 14 boxes are damaged and discarded. If each remaining box is worth $4, what is the total dollar value of the remaining boxes?",
+      "ground_truth": "500",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0274",
+      "category": "logic_deduction",
+      "question": "If today is Thursday, what day of the week will it be exactly 143 days from today?",
+      "ground_truth": "Sunday",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0275",
+      "category": "logic_deduction",
+      "question": "If today is Monday, what day of the week will it be exactly 140 days from today?",
+      "ground_truth": "Monday",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0276",
+      "category": "allocation",
+      "question": "A small workshop pays $360 in fixed monthly rent and $9 in materials per gadget. If each gadget sells for $17, how many gadgets must be sold in a month to exactly break even?",
+      "ground_truth": "45",
+      "answer_type": "number",
+      "trap_answer": "21",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0277",
+      "category": "logic_deduction",
+      "question": "Five runners (Clara, David, Kiran, Olga, Wendy) finished a race with no ties.\nDavid did not finish first, and Clara finished last. Wendy finished ahead of Clara, and behind Kiran. Olga finished ahead of David. Kiran finished immediately behind David.\nWho finished fourth?",
+      "ground_truth": "Wendy",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0278",
+      "category": "allocation",
+      "question": "A small workshop pays $165 in fixed monthly rent and $9 in materials per gadget. If each gadget sells for $14, how many gadgets must be sold in a month to exactly break even?",
+      "ground_truth": "33",
+      "answer_type": "number",
+      "trap_answer": "11",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0279",
+      "category": "multistep_math",
+      "question": "Uma can paint a fence alone in 12 hours, while Kiran can paint the same fence alone in 4 hours. Working together at their constant rates, how many hours will it take them to paint the fence?",
+      "ground_truth": "3",
+      "answer_type": "number",
+      "trap_answer": "8",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0280",
+      "category": "crt_trap",
+      "question": "A lamp and a speaker together cost $150. The lamp costs $100 more than the speaker. How many dollars does the speaker cost?",
+      "ground_truth": "25",
+      "answer_type": "number",
+      "trap_answer": "50",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0281",
+      "category": "number_theory",
+      "question": "An arithmetic sequence starts at 3 and increases by 6 each term (3, 9, 15, ...). What is the sum of the first 18 terms?",
+      "ground_truth": "972",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0282",
+      "category": "crt_trap",
+      "question": "Uma drives 180 km from Town A to Town B at 90 km/h, and immediately drives back along the same 180 km route at 30 km/h. What is Uma's average speed in km/h for the entire round trip?",
+      "ground_truth": "45",
+      "answer_type": "number",
+      "trap_answer": "60",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0283",
+      "category": "crt_trap",
+      "question": "An duckweed mat on a lake doubles in area every single day. If it takes 19 days to cover the entire surface, on which day did it cover one-quarter of the surface?",
+      "ground_truth": "17",
+      "answer_type": "number",
+      "trap_answer": "4",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0284",
+      "category": "logic_deduction",
+      "question": "In a club of 53 members, 28 play chess, 39 play tennis, and 2 play neither chess nor tennis. How many members play BOTH chess and tennis?",
+      "ground_truth": "16",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0285",
+      "category": "logic_deduction",
+      "question": "Five runners (Farid, Grace, Juno, Kiran, Liam) finished a race with no ties.\nFarid finished immediately behind Juno. Grace finished ahead of Kiran, and behind Farid. Liam finished ahead of Juno. Juno did not finish first, and Kiran finished last.\nWho finished second?",
+      "ground_truth": "Juno",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0286",
+      "category": "crt_trap",
+      "question": "David drives 240 km from Town A to Town B at 15 km/h, and immediately drives back along the same 240 km route at 30 km/h. What is David's average speed in km/h for the entire round trip?",
+      "ground_truth": "20",
+      "answer_type": "number",
+      "trap_answer": "22",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0287",
+      "category": "number_theory",
+      "question": "Beacon A flashes every 15 seconds and Beacon B flashes every 12 seconds. If both beacons flash together at time 0, after how many seconds will they next flash together?",
+      "ground_truth": "60",
+      "answer_type": "number",
+      "trap_answer": "180",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0288",
+      "category": "crt_trap",
+      "question": "Tariq drives 90 km from Town A to Town B at 25 km/h, and immediately drives back along the same 90 km route at 100 km/h. What is Tariq's average speed in km/h for the entire round trip?",
+      "ground_truth": "40",
+      "answer_type": "number",
+      "trap_answer": "62",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0289",
+      "category": "probability_counting",
+      "question": "In a league with 12 teams, every team plays every other team twice (once at home and once away). How many total games are played in the league?",
+      "ground_truth": "132",
+      "answer_type": "number",
+      "trap_answer": "66",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0290",
+      "category": "probability_counting",
+      "question": "In a league with 13 teams, every team plays every other team twice (once at home and once away). How many total games are played in the league?",
+      "ground_truth": "156",
+      "answer_type": "number",
+      "trap_answer": "78",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0291",
+      "category": "allocation",
+      "question": "104 hikers need to cross a river in boats that hold at most 18 hikers each. Using the minimum number of boats needed so everyone crosses at once, how many empty seats will be left across the boats?",
+      "ground_truth": "4",
+      "answer_type": "number",
+      "trap_answer": "14",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0292",
+      "category": "logic_deduction",
+      "question": "Five runners (Ben, Elena, Grace, Ivan, Tariq) finished a race with no ties.\nIvan finished ahead of Ben, and behind Elena. Grace finished ahead of Tariq. Elena finished immediately behind Tariq. Tariq did not finish first, and Ben finished last.\nWho finished first?",
+      "ground_truth": "Grace",
+      "answer_type": "word",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0293",
+      "category": "crt_trap",
+      "question": "A mug originally priced at $1000 increases in price by 20% in January, and then decreases by 20% from the new price in February. What is the final price in dollars?",
+      "ground_truth": "960",
+      "answer_type": "number",
+      "trap_answer": "1000",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0294",
+      "category": "number_theory",
+      "question": "An arithmetic sequence starts at 2 and increases by 5 each term (2, 7, 12, ...). What is the sum of the first 8 terms?",
+      "ground_truth": "156",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0295",
+      "category": "multistep_math",
+      "question": "Liam can paint a fence alone in 12 hours, while Hana can paint the same fence alone in 4 hours. Working together at their constant rates, how many hours will it take them to paint the fence?",
+      "ground_truth": "3",
+      "answer_type": "number",
+      "trap_answer": "8",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0296",
+      "category": "crt_trap",
+      "question": "A lamp and a chair together cost $130. The lamp costs $80 more than the chair. How many dollars does the chair cost?",
+      "ground_truth": "25",
+      "answer_type": "number",
+      "trap_answer": "50",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0297",
+      "category": "number_theory",
+      "question": "Beacon A flashes every 6 seconds and Beacon B flashes every 15 seconds. If both beacons flash together at time 0, after how many seconds will they next flash together?",
+      "ground_truth": "30",
+      "answer_type": "number",
+      "trap_answer": "90",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0298",
+      "category": "allocation",
+      "question": "90 hikers need to cross a river in boats that hold at most 36 hikers each. Using the minimum number of boats needed so everyone crosses at once, how many empty seats will be left across the boats?",
+      "ground_truth": "18",
+      "answer_type": "number",
+      "trap_answer": "18",
+      "tolerance": 0.01
+    },
+    {
+      "task_id": "task_0299",
+      "category": "number_theory",
+      "question": "An arithmetic sequence starts at 3 and increases by 4 each term (3, 7, 11, ...). What is the sum of the first 11 terms?",
+      "ground_truth": "253",
+      "answer_type": "number",
+      "trap_answer": null,
+      "tolerance": 0.01
+    }
+  ]
+}
